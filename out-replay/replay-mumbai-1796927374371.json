@@ -1,0 +1,4244 @@
+{
+ "summary": {
+  "token": "0x8873f730c0ab7fc7b34d8172142757c4c8df7c88",
+  "playMoney": true,
+  "season": "Mumbai",
+  "from": "2025-06-01",
+  "to": "2025-09-27",
+  "pools": {
+   "guarded": "0x6dec04667979f7aa1152683fd5b8ea93e5942f1d",
+   "unguarded": "0x85ef744ecde877fcb0cf1cc264181affe7759f6a"
+  },
+  "guarded": {
+   "paid": "210000",
+   "unpaid": "0",
+   "txs": 308,
+   "revertedOrRefused": 127
+  },
+  "unguarded": {
+   "paid": "279000",
+   "unpaid": "291000",
+   "txs": 307,
+   "revertedOrRefused": 124
+  }
+ },
+ "records": {
+  "guarded": [
+   {
+    "step": "setUnderwriter",
+    "tx": "https://explorer-test.qday.info/tx/0xcf65b85e66f175db63dac9047d2a684959d80941fb5e48cad65ad33b5cc3be8e",
+    "status": "success"
+   },
+   {
+    "step": "setAttester0",
+    "tx": "https://explorer-test.qday.info/tx/0x4afadd266f631b1febae79a2956b8499363915efa0342cce71b13876b4d0dae9",
+    "status": "success"
+   },
+   {
+    "step": "setAttester1",
+    "tx": "https://explorer-test.qday.info/tx/0x3dd756aed7b36c27c6c201a9b74fa5cfa58c4d0e4b45c184959473db0faa798a",
+    "status": "success"
+   },
+   {
+    "step": "addZone",
+    "tx": "https://explorer-test.qday.info/tx/0xdd173fc6e539ec99861de71d77e0102759154ac04a83da9ff59ead1bb7acc608",
+    "status": "success"
+   },
+   {
+    "step": "enroll",
+    "tx": "https://explorer-test.qday.info/tx/0x2034d9934c303fc106aed2e043ca7b76d389a5b23fc2e730b43978fea0a6966e",
+    "status": "success"
+   },
+   {
+    "step": "approve",
+    "tx": "https://explorer-test.qday.info/tx/0x74ec4217bd4201fb4ee16fab91bd03ea72b2456ce9fcb5b987a5416c7621fae5",
+    "status": "success"
+   },
+   {
+    "step": "fund",
+    "tx": "https://explorer-test.qday.info/tx/0x2934118f52ac5752059f3f2ed668725f061958d64def7fd0db8f70ccf1bf0804",
+    "status": "success"
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x70dd6518251c13313cdee16a420e633169c9bc0eff2775ebaeabff86aa902fac",
+    "status": "success",
+    "week": 1,
+    "rateBps": 417
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x045ff831bc3d866dce51e7fb88a532810489831c9ded0e06be47ea78cca4b577",
+    "status": "success",
+    "week": 1,
+    "riders": 10
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x7d05cf01b8bab1a7b34efde8415f2852ebc42373c7df62cfb9280ab4cec36c52",
+    "status": "success",
+    "week": 2,
+    "rateBps": 521
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x832f2e6a0f970367d1ff557154e11d1e7f8bf49308ebae4b9c5c80d5e8fde993",
+    "status": "success",
+    "week": 2,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x557e58a2356203358dcb5a2f5c7f67e7561bcf0bf469f64f3387b90c6fb65cb4",
+    "status": "success",
+    "date": "2025-06-01",
+    "mm": 11.5
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xe3daa533819607ac16eb72eef61000bb2cec022c85b763328ce7eee056caa056",
+    "status": "success",
+    "date": "2025-06-01",
+    "mm": 7.89
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x8f7dd75fd7900cefc5fdc0f31ff11dd41f7bcc3e8ba55c321c45a77c06be8c27",
+    "status": "success",
+    "date": "2025-06-02",
+    "mm": 8.8
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x178e077d269632d9bbdc5ce21b27e27836ff2a05eb4733838ec3f2041bbe6525",
+    "status": "success",
+    "date": "2025-06-02",
+    "mm": 5.06
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xadf7a0f94296224adf8554a30b78062258816bb24bf761979505d0f83045c815",
+    "status": "success",
+    "date": "2025-06-03",
+    "mm": 12.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x0de865f7dd778a45db6c93d239607cf04526588389153c1ec349b22ea404baa7",
+    "status": "success",
+    "date": "2025-06-03",
+    "mm": 11.28
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xf8e343b22d942ba7d239f58576bee314dbc92f33872e87681b872025c12f78ec",
+    "status": "success",
+    "date": "2025-06-04",
+    "mm": 4.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x5e269a1b0fd8966105e6f5abdf0096006890ba20274ec548896a52462652fc5e",
+    "status": "success",
+    "date": "2025-06-04",
+    "mm": 6.15
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x94cbe27155eb61c9fdb65c95c21fa78dae6a0fb22aa0d3e8c0c73e248d485e5e",
+    "status": "success",
+    "week": 0
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xf2c2cbc7a0f3503504b01fa26e7cf3065a2fd7677e4eef517e8f6de4c06b15e3",
+    "status": "success",
+    "date": "2025-06-05",
+    "mm": 1
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xec8e6663fc25b11325eaa34f2765a8796b24456c9c8a9ef8edb79ab82d1a8a68",
+    "status": "success",
+    "date": "2025-06-05",
+    "mm": 3.75
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xcc8b2d5ab66c0b314aa602eee3f06bed1afaec36355e126c0dfd5d88762c531f",
+    "status": "success",
+    "date": "2025-06-06",
+    "mm": 6.1
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xb07851453d4ddffae06b5ce1fcb2cc371d6b91250fe155717bd24df3c13d212c",
+    "status": "success",
+    "date": "2025-06-06",
+    "mm": 11.87
+   },
+   {
+    "step": "attackQuote",
+    "tx": "https://explorer-test.qday.info/tx/0x7e82306faaf578e6331e06e90bac01cbb4fc105d6f8711a949aa283ada90c04a",
+    "status": "reverted",
+    "week": 3,
+    "rateBps": 1
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x82cacb81d08e488f07f8679e0d38563193b498027f5abb07666cd40f99422b14",
+    "status": "success",
+    "week": 3,
+    "rateBps": 651
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x2dc4004e0b5a510d170c0212913a1cf2d534e4dd6ac2fed93ecb83992376b5a1",
+    "status": "success",
+    "week": 3,
+    "riders": 10
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xc29b019c5a50e857f5b7679411687ce458e43cc9243d2992b56824ffb3a8e7f0",
+    "status": "reverted",
+    "date": "2025-06-07",
+    "mm": 15.46
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xb55c5d71bbd8f82a069c31006f80abdbe0e23eebe09cab53e8e972d26979551f",
+    "status": "reverted",
+    "date": "2025-06-07",
+    "mm": 7.4
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x403d2bf4d4786cc62905e792d8891d836145319be828b9e6afc5064e711f952b",
+    "status": "reverted",
+    "date": "2025-06-08",
+    "mm": 5.5
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x843e55669f0cf209d0179127fa907967805d4f5f7f747528cee585bd5ae5eb33",
+    "status": "reverted",
+    "date": "2025-06-08",
+    "mm": 0.57
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xe6716587873ad26a7f058ffbf92989dc165c6761e597854fa0a3bb0289736e1e",
+    "status": "reverted",
+    "date": "2025-06-09",
+    "mm": 0.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x8d65c1d85b3adde71b054dde4f8d8a2bbeaa4fa61ea8d238d25345b4f02249f1",
+    "status": "reverted",
+    "date": "2025-06-09",
+    "mm": 0.19
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xd41b8cfd9471b57dc9beac751e5e32d642d08d3ca33e349877fc8df99fc65285",
+    "status": "reverted",
+    "date": "2025-06-10",
+    "mm": 0.8
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x892233e08e2c4cb61fd97a407152c5c7c1bf38df0642a29f46134b2706669052",
+    "status": "reverted",
+    "date": "2025-06-10",
+    "mm": 0.41
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x4e01cd4ae0a5f611b8cfd0f77c72e4f09c381e93d588ea6b1ae620e37a33d5a2",
+    "status": "reverted",
+    "date": "2025-06-11",
+    "mm": 1
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x6adf5ca99ea136f7e733030d2b29d0c906ebd4dabca1babbd884c874b8d4f6f1",
+    "status": "reverted",
+    "date": "2025-06-11",
+    "mm": 2.94
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0xda16dfa6f04c7b476b6dc67ddd8e8ff8a9c5842731351905614e95fa6f9e5f3f",
+    "status": "success",
+    "week": 1
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xd70c4cdc74895bc5d5865c33ab30a6561a5a7ad73092d6a63cfbfd6c528ae55b",
+    "status": "reverted",
+    "date": "2025-06-12",
+    "mm": 3.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xeb945b81b1e2ebb1e61ce4b10aee4b6da90616ce02492cee3a57174fd934228b",
+    "status": "reverted",
+    "date": "2025-06-12",
+    "mm": 14.24
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xc9838bb9b00c610d0739a28b7f765452b5b5971d2599fa3decef00ba9b08c05c",
+    "status": "reverted",
+    "date": "2025-06-13",
+    "mm": 57.5
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x62a2a6091a721ffb514c1d841820010dc24e0105d9a816380bef77efc4be1430",
+    "status": "reverted",
+    "date": "2025-06-13",
+    "mm": 25.31
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0xb60eedfa1b05187206cde16fb9c2a9295e30e361080b7e8012a7e3825cc07a9f",
+    "status": "success",
+    "week": 4,
+    "rateBps": 813
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x63f1b34f8cc7520afb311cda2ea446929fd0e67c1036a3258cb1203f76148e4b",
+    "status": "success",
+    "week": 4,
+    "riders": 10
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xe0dd0b5286e71ae9920251426cace1925314fcbf74ccc201426d9bd6bb0e9742",
+    "status": "reverted",
+    "date": "2025-06-14",
+    "mm": 25.92
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x53db109a3819001ec5b87e8ea92ad7f1c0c03b3afc7495640eea3ff02d48838b",
+    "status": "reverted",
+    "date": "2025-06-14",
+    "mm": 35.7
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x5bec591489bbfdb1884572bf2d61e0c231b4c30729843f3a78e13a0cf5bec280",
+    "status": "reverted",
+    "date": "2025-06-15",
+    "mm": 72.8
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xec23c969a836f365282536f9248468812f56acbc722af3ee123b0cddd19fe2e5",
+    "status": "reverted",
+    "date": "2025-06-15",
+    "mm": 47.35
+   },
+   {
+    "step": "settleSkipped",
+    "day": 21,
+    "dayStatus": 0,
+    "weekEvents": 0
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x7496ae25d0b956e80ca32dba1b3f06959c413640fffb6cd0158733ec61340bb5",
+    "status": "success",
+    "date": "2025-06-16",
+    "mm": 79.7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x854fd35830d46934919138c8492684cf078c10234665d310fb0616135b7316e4",
+    "status": "success",
+    "date": "2025-06-16",
+    "mm": 93.66
+   },
+   {
+    "step": "settle",
+    "tx": "https://explorer-test.qday.info/tx/0x3ca2e688fea37dc119594ab27e2591e428312990d4e30b85836783ed233fa7cf",
+    "status": "success",
+    "day": 22
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xcbed562e4c427b178b6596912f681fec12d083375c366925e674ec8ac72e07b6",
+    "status": "success",
+    "date": "2025-06-17",
+    "mm": 23.92
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x16895e3ed5d367bba0286bab4e64886e8fb2068230818bc8f603fd35f47eede9",
+    "status": "success",
+    "date": "2025-06-17",
+    "mm": 24
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xb7466256f8581dd47b587a3a2f26149d417e96da4f4146c8dfcc0b3a72d98528",
+    "status": "success",
+    "date": "2025-06-18",
+    "mm": 88.05
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x34acd3d86b77485f09372a9c604347b6126dc90c1dff982dd3ed6be39e7bd758",
+    "status": "success",
+    "date": "2025-06-18",
+    "mm": 95.2
+   },
+   {
+    "step": "settle",
+    "tx": "https://explorer-test.qday.info/tx/0x5aac02f9f226f2ff43ab8a6131fa3982eb2bc662ab9d6c7e7ed358ac7f51df21",
+    "status": "success",
+    "day": 24
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x31f4dbde7243ecbc237e75323696ea39324abed037cd4b0db82fb9aae69cedbb",
+    "status": "success",
+    "week": 2
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x2e9bc4fe184592fca204878bed4b52d38e4e935bed92bd4b7e7b1cf932b9dfba",
+    "status": "success",
+    "date": "2025-06-19",
+    "mm": 50.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xc495771df32f77f820ff5f463ed719a2a033f12db7a12a86cde42ca30ad0f55d",
+    "status": "success",
+    "date": "2025-06-19",
+    "mm": 55.21
+   },
+   {
+    "step": "settle",
+    "tx": "https://explorer-test.qday.info/tx/0x9237eea9d5ccb0d9ec4c2173415164f5c532e84ccf397d28af7a9cc2b5880e70",
+    "status": "success",
+    "day": 25
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x0c26d0f6f81043b7d5d796249b3c57214811de8e752e07957b702acd82e76b14",
+    "status": "success",
+    "date": "2025-06-20",
+    "mm": 16.29
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xebd65b405c25816c4d5908ce0c527240080db026adb8b60d41d9b0ea85aa1bad",
+    "status": "success",
+    "date": "2025-06-20",
+    "mm": 14.7
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0xcb6c60e9758c7e14e059dbf3fb1beaa8499f7aa21ca027284d3b8917dbd4c92f",
+    "status": "success",
+    "week": 5,
+    "rateBps": 1016
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x48dfc95e6d2011694ff1b436a7ba72bdc3fa70886d8c009f55ed2590da5bb1e2",
+    "status": "success",
+    "week": 5,
+    "riders": 10
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xc4636da1b6ae74d8b1a25bb781c7cc30a32e7f8cf09b108f34ed71f7e3c6fdcb",
+    "status": "success",
+    "date": "2025-06-21",
+    "mm": 11.84
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x6b007409e421db1387b210a87ed54b48e57558a8760049c3df593e4acb828ce5",
+    "status": "success",
+    "date": "2025-06-21",
+    "mm": 7.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xfc42b760e1979c4fbe65679dc73e6419aa868fc3afe8065261615ff06d5e7774",
+    "status": "success",
+    "date": "2025-06-22",
+    "mm": 13.85
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x1167a41a243f910cd38c3b644ec3d7dd90237d1e7afddf8b2f85befe7acc3a6a",
+    "status": "success",
+    "date": "2025-06-22",
+    "mm": 24
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x767364014aab26f662c5148c52442ac51c7ec26e00c418a2f1830c1e579d2426",
+    "status": "success",
+    "date": "2025-06-23",
+    "mm": 48.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x8f0f7aa55ec6c24a015a8205e9b422119888766abdf1b1ec1b7fa6799d4208b9",
+    "status": "success",
+    "date": "2025-06-23",
+    "mm": 29.96
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x1990fe70bb2384e5b6b7a2d9268dbc40327d4d14e2605e32cc4c5779e5343999",
+    "status": "success",
+    "date": "2025-06-24",
+    "mm": 22.52
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x6d1b023e1dfac8b9f479a1b3f6c3058f8f1833ab6873aae210b0efe1d25d4c18",
+    "status": "success",
+    "date": "2025-06-24",
+    "mm": 19.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x6e4a6b340f16ed59c4b1d88ea0e6688937a9f038a40a416bd5511a3249ec9444",
+    "status": "success",
+    "date": "2025-06-25",
+    "mm": 10.67
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xc832ac9c6a3b5e0ebe4a83d594d7b15f0061aab28adac31fb9a6542d7781ed3d",
+    "status": "success",
+    "date": "2025-06-25",
+    "mm": 14.7
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0xef29b477762b95523b0f484e5227447bb6499ef7434198142be7929c68291351",
+    "status": "success",
+    "week": 3
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x91641e3a45276e993c240afe2dab3f2b1fe894e869d996b172641b976a850b7e",
+    "status": "success",
+    "date": "2025-06-26",
+    "mm": 23.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x3bdfd9e7cfb0d7fb296b48a730e22c1b31a8017511af348091cd051fe0c5bf1d",
+    "status": "success",
+    "date": "2025-06-26",
+    "mm": 16.88
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x42d0293ee1f23ef1195a7ef484501396258395f072ea3990cb383b87d66d6358",
+    "status": "success",
+    "date": "2025-06-27",
+    "mm": 20.06
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xc79c3bcc130f3c1be928e3e8e9736daa94bd5a0df6a7db077db3de58c1e12ec1",
+    "status": "success",
+    "date": "2025-06-27",
+    "mm": 11.4
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x69780ba7b610071f7c36489c56a62dc32a298ce3aeb64f2ed5731bbf771f5a39",
+    "status": "success",
+    "week": 6,
+    "rateBps": 1270
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x08ad9481416c9531833b8eb2f424e2c92e2084feeddc5afd62067b24f769700e",
+    "status": "reverted",
+    "week": 6,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xf0f0327fb7717c91710d52b982493f78625c01c7c845c367a67d7397aa42d087",
+    "status": "success",
+    "date": "2025-06-28",
+    "mm": 28.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xfffca034fce087998020e8602e5411723a13f8f01e3fe3bb7850c3f1d886cbcc",
+    "status": "success",
+    "date": "2025-06-28",
+    "mm": 12.15
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xe3528ef5f597aab1a0d36a56192c645afc455b200d3fd480576ef00b5b27ada4",
+    "status": "success",
+    "date": "2025-06-29",
+    "mm": 15.8
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x927f6d906325440cfe73125e84a675dbdbfb3dda5b6afac9a5d231e4a50b5c25",
+    "status": "success",
+    "date": "2025-06-29",
+    "mm": 12.81
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x593b47aef1a38c7d3e5eb60bd2ec5a9b2b5a9df23a20305a4863488bcfde5f87",
+    "status": "success",
+    "date": "2025-06-30",
+    "mm": 16.89
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x90f0e44db8b2e7c2f90e78ee9faa3004cd0c272c813afc7d21bc143359a60843",
+    "status": "success",
+    "date": "2025-06-30",
+    "mm": 27.3
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x8334b696c4e5fdaa8ec0de18695ba60eb97bc356aa61cc36893e7761a698bf05",
+    "status": "success",
+    "date": "2025-07-01",
+    "mm": 37.1
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x6069de95081ddb1cfb341bddd9e2082b856150bdc86e088a1e5f74d1a444496d",
+    "status": "success",
+    "date": "2025-07-01",
+    "mm": 21.23
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x495b4f1d1d4c7e7e7371f54b37df09121968b4c945da1bbc2450d2009ea9aea1",
+    "status": "success",
+    "date": "2025-07-02",
+    "mm": 33.7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x3d1e842b7472d4015aea001b84dfd3085b34992e09230015b4e7b39bad525fb8",
+    "status": "success",
+    "date": "2025-07-02",
+    "mm": 32.22
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x496e48291d65af16db99f0074ddb13ec142101ec5a73334a696b0af593f20430",
+    "status": "success",
+    "week": 4
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x2f194673896c66279f734146e33910cc96faa353b059aa63c48ae6ba3353eddc",
+    "status": "success",
+    "date": "2025-07-03",
+    "mm": 24
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x5b7733fcfbf3bdd65318ba0d26fadd97740d849adb018cf090ff87b2bb2c9eae",
+    "status": "success",
+    "date": "2025-07-03",
+    "mm": 36.59
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x1af4aea1e129a2648de49fedd49c0ac5e2322ddb69b5ee72c832a1705cc162a5",
+    "status": "success",
+    "date": "2025-07-04",
+    "mm": 20.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x0fc21d7fcb4d22955fbd21f548b7699bfdc7ddae60ff15c8ab02db6a83f5939c",
+    "status": "success",
+    "date": "2025-07-04",
+    "mm": 27.31
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0xb263a91601f432369539078462399ef3763932330b5b897a571232c3060e79b4",
+    "status": "success",
+    "week": 7,
+    "rateBps": 1587
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x3a570a057ba2381d052af546d67d0220dc8aded5d4883eebfb934a61ae4e3712",
+    "status": "success",
+    "week": 7,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xf32abd9d6db4d2491e34bf291d5534c8e523163bfdb439503f4f076de2507153",
+    "status": "success",
+    "date": "2025-07-05",
+    "mm": 39.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xdd6394704694307c3d61d501157fff5a076dc631e3a646e20146f2cd2e23eee2",
+    "status": "success",
+    "date": "2025-07-05",
+    "mm": 42.63
+   },
+   {
+    "step": "settle",
+    "tx": "https://explorer-test.qday.info/tx/0x817d3239b435a72b6cccb99f3c352350bbd2f3e91d9993c89b926086fa7dc627",
+    "status": "success",
+    "day": 41
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xd566e6c6923a3e4db72c280a85c209266195d5508b4329d892f05e7721316a8c",
+    "status": "success",
+    "date": "2025-07-06",
+    "mm": 27.8
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x69f24fbea956f501ea2225052947374a9577029d658818d02302a854c9110f48",
+    "status": "success",
+    "date": "2025-07-06",
+    "mm": 30.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x078aa0d1128b73bddf20ea9db7611bec447018ad8e2ae3813f64bc32f08e1047",
+    "status": "success",
+    "date": "2025-07-07",
+    "mm": 14.49
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xf0b50c9c5b9b99f27cb035a6483d3233084c8863fc311ba16a0acd41b50152a1",
+    "status": "success",
+    "date": "2025-07-07",
+    "mm": 4.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x791ca19f88eb40adab0b7a1e0f5f1af7cbb17de2350f2f3a13a0cd5a4e40a16b",
+    "status": "success",
+    "date": "2025-07-08",
+    "mm": 8.2
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x0db42d9f224ef8b352a9158abba5b72e4d8c3c73cca0ec56f8a00a7bde018f28",
+    "status": "success",
+    "date": "2025-07-08",
+    "mm": 4.6
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x382015ab62ac9e13368c3891779bb95c1457ec6ae00b5cf9bd5f49a110fe006a",
+    "status": "success",
+    "date": "2025-07-09",
+    "mm": 15.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x51a3b4ec41945811b90d73c8f54d05da14029f4b03c8d5150b57947323c00c8b",
+    "status": "success",
+    "date": "2025-07-09",
+    "mm": 16.02
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x0f22b143d4d27ff0b17c878e198d1b28c99804844c1b0ed4006d946e213fb861",
+    "status": "success",
+    "week": 5
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xefd5ac978b5aaa5459b53d384de069428fa3e942691fce83e853fb5c61077676",
+    "status": "success",
+    "date": "2025-07-10",
+    "mm": 7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x73bac471defb654ab583d5d772a03d9b251c60144805760265b24f41ca1a86fc",
+    "status": "success",
+    "date": "2025-07-10",
+    "mm": 9.58
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x4dfa0c5d3361a1adc625c369e459165be41a1910811cac45cc0fd7f51f1d1add",
+    "status": "success",
+    "date": "2025-07-11",
+    "mm": 5.7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x92f76efeadf8f4a5ea3686880667a8a09091020892c456b01070b1f87ffd5000",
+    "status": "success",
+    "date": "2025-07-11",
+    "mm": 12.23
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x784860774facd396161c42188cec02a5bdd7eea8d905038d76ef5bf3af4d9c15",
+    "status": "success",
+    "week": 8,
+    "rateBps": 1983
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x33d725d53cdff38e7a27e8eb956f10438edc8fec9622924fa1c2d08e71a23187",
+    "status": "success",
+    "week": 8,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x3a93ec51f587eb840267125181b861dee09e7a8804f82429a6c7e3dab4e320ec",
+    "status": "reverted",
+    "date": "2025-07-12",
+    "mm": 4.8
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x6c00ae83a884a474f23aeb093db256bece49941d8db7c32e587edcc738543d8a",
+    "status": "reverted",
+    "date": "2025-07-12",
+    "mm": 11.73
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xe42db6f02cf062ca2d7e5ec7038c72395f691d9a67620cfc437c8e79d3682cdf",
+    "status": "success",
+    "date": "2025-07-13",
+    "mm": 18
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x1c75f1496b35513cbedbdddcb41ac277ffed4203d5425ba8b8c7b78dcc5a68b0",
+    "status": "success",
+    "date": "2025-07-13",
+    "mm": 11.93
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x25e69f8fae2cd07f8a8fb6bedfe7a4fdff090514828bc5bb9be80d35b774324c",
+    "status": "success",
+    "date": "2025-07-14",
+    "mm": 50.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x4d9b964c0e84bb034b4851feefc372c204daf52fe78db0c736d5a27ad6de393d",
+    "status": "success",
+    "date": "2025-07-14",
+    "mm": 31.44
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x77d53d93328ea024382147bb6712c4ac654e5e136d63b1aacfee30dad6a4406b",
+    "status": "success",
+    "date": "2025-07-15",
+    "mm": 39.11
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xe28ad9379555f5d4d7392fa99461e36f0845e1a1085e8c25305872bbe1e2583a",
+    "status": "success",
+    "date": "2025-07-15",
+    "mm": 14.3
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x2db438afa40b3960ecea897fddd1c1403b74a4e50b5574d6dc410daa71903cc7",
+    "status": "success",
+    "date": "2025-07-16",
+    "mm": 6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xceb0bedfea4ec49d3cfd9c602b7deb8ce9cfe0755772491e70abeae59934b255",
+    "status": "success",
+    "date": "2025-07-16",
+    "mm": 9.19
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x447aa91396e4cc0ca405561b5631f5092b99099947cb409e953649a016fe65df",
+    "status": "success",
+    "week": 6
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xbf00e8fadf009474ce3f060e5e21eaf4149e112dc7503adbdae51548f4872701",
+    "status": "success",
+    "date": "2025-07-17",
+    "mm": 4.7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xe58630d0d2e1403744535fc62099541b00820105ab00d3862570c16ce5669a10",
+    "status": "success",
+    "date": "2025-07-17",
+    "mm": 2.21
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x5162a28be1c9c51bf21c83d6109eb492d3075b5def2edba421100905911cc704",
+    "status": "success",
+    "date": "2025-07-18",
+    "mm": 3.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x7af71fb9e28fbc0c5da18b3e6b706e21034f5c7cb25e4662119df8f0b44b6303",
+    "status": "success",
+    "date": "2025-07-18",
+    "mm": 2.04
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0xf83012f58636a8fee1dd04d11a7eb68e860980abac2063b2057661c95dea67a2",
+    "status": "success",
+    "week": 9,
+    "rateBps": 2478
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x77cb9fb00efb31fd87a0da9a29c1c54c3cad4bad8c7ebe99169da13902ff39dc",
+    "status": "reverted",
+    "week": 9,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xaa1c2c2c73312fd86a0b48fd670d7eac2aed98879db70614e34284891894167d",
+    "status": "success",
+    "date": "2025-07-19",
+    "mm": 6.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x89363e59fee310aca746c50e7d37a15d2f65e9464b02d824eb59a9f1c32b38f0",
+    "status": "success",
+    "date": "2025-07-19",
+    "mm": 6
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x7c65e9f7b7becd21ad409a5aff446eb1e49cc42b87957341ee3bfc2662d8c44a",
+    "status": "success",
+    "date": "2025-07-20",
+    "mm": 11.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x60798341e5af48ad0d5fefc485d95be85920eda8ffcefbce9882172a89bed9b0",
+    "status": "success",
+    "date": "2025-07-20",
+    "mm": 22
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x3e61f322517ca93da1ac1c6f6738cb0c81216b6ca325b39c73e813454efce3d9",
+    "status": "success",
+    "date": "2025-07-21",
+    "mm": 21.5
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x4d470d4f82f92d237a5a1921522783e2b10f174364b1116bdc60c114ce2fd770",
+    "status": "success",
+    "date": "2025-07-21",
+    "mm": 47.27
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x4701aa86589d1318871dbe464c83548952eaaa916cf762bb5352438420c844de",
+    "status": "success",
+    "date": "2025-07-22",
+    "mm": 23.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x60f65dbfb398ea8b63afa056ad98763be715d0220e427a87e0bbec42024d8b19",
+    "status": "success",
+    "date": "2025-07-22",
+    "mm": 35.44
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x5f1df08ef5076e0b422f6ec0cb0254762a81dd85f751141db0a46685407ccbcc",
+    "status": "success",
+    "date": "2025-07-23",
+    "mm": 53.02
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x91e8ccc7dbbe97106b638b67e34a6db48eb74ca9efaa6c6e5a7646f981eaa99c",
+    "status": "success",
+    "date": "2025-07-23",
+    "mm": 11.2
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0xf9054e274c7358c2960448bed15d2ed2bd4d9dda9a8ed1a42476a2fecf07707e",
+    "status": "success",
+    "week": 7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xd27eb9a4549cff4e7bcaba204b44c72f9c7bfa72af82f7c5e9aacb77b8ffccca",
+    "status": "reverted",
+    "date": "2025-07-24",
+    "mm": 41.4
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x16dc8747f0c3c9953e2174724c2dd7496c3b7a6a918cce7d5136741789f762ed",
+    "status": "reverted",
+    "date": "2025-07-24",
+    "mm": 25
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x3e739cc77b75126407ee1aff18741b0c1d91a00268d47074c81b0c536b98af2c",
+    "status": "reverted",
+    "date": "2025-07-25",
+    "mm": 31.1
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xd30213e44ce68edededbe18d6624e6e5f25679d1f03c60bd92b2ca0239524416",
+    "status": "reverted",
+    "date": "2025-07-25",
+    "mm": 57.88
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0xdf15001033aeab2cc727ab2c6427d6909e58717de7ce84416fada9a3a0b9a4ee",
+    "status": "success",
+    "week": 10,
+    "rateBps": 3097
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x44224cba09d9de53a114145be15488a76ca7f03c446f73710869d044dd514b7a",
+    "status": "success",
+    "week": 10,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x69433795883e41145cae5331b60213b9c5ca358c8ea1a77bbb7a246d5ee1e566",
+    "status": "reverted",
+    "date": "2025-07-26",
+    "mm": 18.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x9e4a6a6260c9879ed71cd40bb1ec1e5ba011c66cb2190751f28c4464bfea5b97",
+    "status": "reverted",
+    "date": "2025-07-26",
+    "mm": 54.89
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x8f45e352414ef3e3d83f39f8d589f878757ae89accce20d7f5f682aeade97841",
+    "status": "reverted",
+    "date": "2025-07-27",
+    "mm": 27.16
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xbcfbd421c9c3d7e2657d14cb171082d5bd48e6330643e43ee80a7444b76b6e4c",
+    "status": "reverted",
+    "date": "2025-07-27",
+    "mm": 8.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x2fe0d99f25fe39c10934fac2fabe8e839222667a0af624afd37a7d16fcce6227",
+    "status": "reverted",
+    "date": "2025-07-28",
+    "mm": 16.23
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x20e84da1338bd488fcff2311f9672768a65ee31c19e8d908d0bdf320ae2b3aef",
+    "status": "reverted",
+    "date": "2025-07-28",
+    "mm": 8.4
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xa87219d75ea1bd0b879b7858a17445aae1f99ac4ccda3b3e6421ae81c5926148",
+    "status": "reverted",
+    "date": "2025-07-29",
+    "mm": 11.1
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x4fae128380da0906326735a6982d445a8e327693f4d765978fcc394306b3a2c5",
+    "status": "reverted",
+    "date": "2025-07-29",
+    "mm": 14.29
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xcd5d9161dcb609e8d014436ae538a18567338d6ebad70be8121737271ac688d9",
+    "status": "reverted",
+    "date": "2025-07-30",
+    "mm": 4.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xdbedc2628e3c162e74d8c0de6b0750e62555b97d79460f2aa5f6e4446e364342",
+    "status": "reverted",
+    "date": "2025-07-30",
+    "mm": 9.63
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x700af3c3bc4c7963157ef33b216cd70178ada2fff8435da3a25f0335c0cf5674",
+    "status": "success",
+    "week": 8
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x6b48366ffe831ee5b1e6d7794d0d918a83af5ede099ea07d287253900ae8333d",
+    "status": "reverted",
+    "date": "2025-07-31",
+    "mm": 6.84
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xaeeccc999da3c0d312a78a18a352d8b807e56754c92ee21ca31d8d4fd69d92d9",
+    "status": "reverted",
+    "date": "2025-07-31",
+    "mm": 3.7
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x473192b8197cd2fa131fad17027c3cf5db41cc6ef8a11183fe2a38cb258d249a",
+    "status": "reverted",
+    "date": "2025-08-01",
+    "mm": 5.1
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x0859343cc743bd827aa799554039043835ad58030a6a67db18d96915b69bd224",
+    "status": "reverted",
+    "date": "2025-08-01",
+    "mm": 3.94
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x320376f749579742ee65a4177086a9669950fb9c2cad32dc97d015fa6df52cc6",
+    "status": "success",
+    "week": 11,
+    "rateBps": 2322
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x856c29cdcf7ac77ee893a5778dfe8e7f9ca71b00d9ee5c3786d212bcb2f509ca",
+    "status": "success",
+    "week": 11,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xf476a5176c7c189662789b09918740c83a6a091ed00a6ffdd2504c56e6ca911f",
+    "status": "reverted",
+    "date": "2025-08-02",
+    "mm": 8.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xe35913ccbc2a57ca5c4660fc9e0dd1fcf3858e65b05605359fd33b8bdf805c3f",
+    "status": "reverted",
+    "date": "2025-08-02",
+    "mm": 6.59
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xed75a0186a8da127b4cb93e8189f7da947cb24922a15a84c8cb589cbb90e3db0",
+    "status": "reverted",
+    "date": "2025-08-03",
+    "mm": 3.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xe677f06320e94d3ab528d1f04faa942e34f7eb683aec1862d7ec32a8b27652be",
+    "status": "reverted",
+    "date": "2025-08-03",
+    "mm": 4.35
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x5d4054b489271e215fb8c76ed8cfd0179b4a4bc9a3b44fb50276a9d59444b34c",
+    "status": "success",
+    "date": "2025-08-04",
+    "mm": 3.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x61c43135fa99440334ddb8414cd04c67ed0beb76f210fcebbcebcb56bc770b24",
+    "status": "success",
+    "date": "2025-08-04",
+    "mm": 1.83
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x82f21d11730000e71857b23f2c85217e376d00506237a6736a4f66d7ba6bcfbc",
+    "status": "success",
+    "date": "2025-08-05",
+    "mm": 3.74
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xc9b6d0683fba7549bffcfac1ddc22702ca352b9965269d2b62058bd773adc106",
+    "status": "success",
+    "date": "2025-08-05",
+    "mm": 3.5
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xb65bce9da2e4c0344a7c62b6cd3e969053217d621ad9776bd85fec54076bd783",
+    "status": "success",
+    "date": "2025-08-06",
+    "mm": 4.55
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xf6adf2d6775bd9a88935dc8580ec576a7ba01836afdbc1693fb1629ad6fb9456",
+    "status": "success",
+    "date": "2025-08-06",
+    "mm": 1.3
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x348d519fe727b48397575fd4e24d17e2a70f95785d3f00e06be6121c81195c71",
+    "status": "success",
+    "week": 9
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x303b85b6669996233abe172fdc5b9a4c083ab5e1fe409757eb83e9df76fec086",
+    "status": "success",
+    "date": "2025-08-07",
+    "mm": 4.13
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xb50600b3f01f10d9e9b4853d020bd6eed73ce6880f38e6982a328d6f72e8d360",
+    "status": "success",
+    "date": "2025-08-07",
+    "mm": 3.4
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x2ede2d29de46eaf1e9f6297e479953675f706f98554605da7b9043769ba7e608",
+    "status": "success",
+    "date": "2025-08-08",
+    "mm": 3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x5eed4abd21a05017d2ea389d14e027f2dcb2db598a2a60a8dff6c07757e3c2cf",
+    "status": "success",
+    "date": "2025-08-08",
+    "mm": 3.4
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0xac3d97c1e4992f1f9edbebea938f72c217c1bd533190dd47ffc44418a8182390",
+    "status": "success",
+    "week": 12,
+    "rateBps": 1741
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x6c952ec4ac7e115b4053881feb78cbe7477fa99ff90d00be7641cebcd20ff345",
+    "status": "success",
+    "week": 12,
+    "riders": 10
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xeb9e769198fac632fa38d4b0adcd97e63661e1e805ceb90a01e9cc5a01318f58",
+    "status": "success",
+    "date": "2025-08-09",
+    "mm": 9.14
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xbcbf5c76232801ae1f7560229234e0d875b408fd562e72b1665ac8c326f60428",
+    "status": "success",
+    "date": "2025-08-09",
+    "mm": 1.4
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xb72b876bf41a76d7d33635a31c598c509d4b54216228d1329f6b798cd325212a",
+    "status": "success",
+    "date": "2025-08-10",
+    "mm": 4.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x657756a718a4702ee1267e0190ff28459980c9ee7f6b54f08851f8684b80fe23",
+    "status": "success",
+    "date": "2025-08-10",
+    "mm": 11.53
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x1e158bc6d652caa44da4d9c3e53b8383769146e242cb72a379a6e5c6915bfacd",
+    "status": "success",
+    "date": "2025-08-11",
+    "mm": 4.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x1f0a37ff3c09d6880c1488c55579cb8071b954a246972fc7c024ef7addba5421",
+    "status": "success",
+    "date": "2025-08-11",
+    "mm": 13.59
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xcd16b451de0f3263e9b45df0c3d6162c6b8e5ab10b648310984eb399a7882823",
+    "status": "success",
+    "date": "2025-08-12",
+    "mm": 4.5
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x9e14c264a092572bb32d3556ba81811e85ec6f522305276f1d33294b7efcad0e",
+    "status": "success",
+    "date": "2025-08-12",
+    "mm": 5.51
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xf0c4b45cfce761cb14fa32ff6f52e284cb5df67d8ecfd74f00b5ebe2b3b90ca4",
+    "status": "success",
+    "date": "2025-08-13",
+    "mm": 26.15
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x04cbb66cbd3c3db54c12ec9bedefcfaa7d11fb7a56a182095ede7224e529393c",
+    "status": "success",
+    "date": "2025-08-13",
+    "mm": 15.7
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x60a6f77561dc832b54f9b0e7f91cbdebed18c7a705e0c812027699d3c8aa6db0",
+    "status": "success",
+    "week": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xfdc490b4da532d4e06027d591d7191642aeab03d3793bb4286855ddf82e6fd95",
+    "status": "success",
+    "date": "2025-08-14",
+    "mm": 60.7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xdf40309fb72d2cb334cc9ed515fac48a0b091851cb0c982c1d90f4574ba4fcc6",
+    "status": "success",
+    "date": "2025-08-14",
+    "mm": 20.51
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xfa5d377a0a2143050e55e054255f8efe364d9e382570ed2d0f7abf36f3af493e",
+    "status": "success",
+    "date": "2025-08-15",
+    "mm": 53.06
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x71ae1c9d331dfc9ff04950f09329085ce47823a706e46b1ae54178f5bb515616",
+    "status": "success",
+    "date": "2025-08-15",
+    "mm": 20.1
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x95646d73cc14b99b222bb83d270de3de4ac1ba351154d23ff3c81ebd2e8dd66c",
+    "status": "success",
+    "week": 13,
+    "rateBps": 1666
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0xecfc51474014d16f133f57ae83b05fdbf21ed9ce1b2d15e37930ec8ff7fac91a",
+    "status": "success",
+    "week": 13,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x8f85de26e99c47385acccb1409f326c45667a1c76360d92715925a2fc64b7e6d",
+    "status": "success",
+    "date": "2025-08-16",
+    "mm": 30.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x24aff49b19c01a9ddedd2e32347f64c4581497992efe48004cf3d79410917bb9",
+    "status": "success",
+    "date": "2025-08-16",
+    "mm": 69.3
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x7affa2c82f63fcce84ddb8d9d165934dd0baf980dec3bcc62aa10c64034f669c",
+    "status": "success",
+    "date": "2025-08-17",
+    "mm": 18.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xf61e496b85fea0f7ffc340f3ef53997463034c7a99bc1aba06e35ff76b1e0cb2",
+    "status": "success",
+    "date": "2025-08-17",
+    "mm": 60.78
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xfc6f2d43b353c148a33ca25d9cef6db8c82d11d071e5a3a4e17b629296583030",
+    "status": "success",
+    "date": "2025-08-18",
+    "mm": 151.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xda270d2ba12b7c41b1bea8b65e3c6d209855ada00ed871e1fe8e635d1c511930",
+    "status": "success",
+    "date": "2025-08-18",
+    "mm": 96.42
+   },
+   {
+    "step": "settle",
+    "tx": "https://explorer-test.qday.info/tx/0xd9b567620a98c27d86a9a3461eaa823208d105dc644741188546679b9605b644",
+    "status": "success",
+    "day": 85
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xaab962b983bc1bec34b7007be4ec58c0720aec6b32ef821a967cd7ef18fa46d6",
+    "status": "success",
+    "date": "2025-08-19",
+    "mm": 114.9
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xb350cd78195361638e591f086a1b9b029da8b42ecce32d2bb7cac3b49a4ac86c",
+    "status": "success",
+    "date": "2025-08-19",
+    "mm": 142.85
+   },
+   {
+    "step": "settle",
+    "tx": "https://explorer-test.qday.info/tx/0xa510e7e5062c4ed4dc88bcc71ab0280e374e56ae0cb9ee4ac10f94e622d79efd",
+    "status": "success",
+    "day": 86
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x13af02a0cca1367f2d877fd6084e27d11870f37491ea18e8204f0c3a8542f348",
+    "status": "success",
+    "date": "2025-08-20",
+    "mm": 68
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x7cc1170647efd5b439e27241118581ef8b3736389a0f1ec803f8e4df45a60db4",
+    "status": "success",
+    "date": "2025-08-20",
+    "mm": 69.09
+   },
+   {
+    "step": "settle",
+    "tx": "https://explorer-test.qday.info/tx/0x8efb27211923979b5386569e7cb9cd160b892467a9e60d19be0077680bfd9b83",
+    "status": "success",
+    "day": 87
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x16dcd3510df54555a40c78d3725899335f46be19195c8b6e6f2398f40e73c892",
+    "status": "success",
+    "week": 11
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x8cc94dca4c7abb2e2854adb49a7bdf22b2b637f2d3b874c9db88f57afa7ccb11",
+    "status": "reverted",
+    "date": "2025-08-21",
+    "mm": 12.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x3283c9e9fd5d5dddb8679fe5d7e0e699bd9fd0bfb4d680d46cf07ca0073ba347",
+    "status": "reverted",
+    "date": "2025-08-21",
+    "mm": 10.82
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xa8075d8e47486271f3ef7fe1f476712c15350d584acf0ad7a6e01421bc550e60",
+    "status": "reverted",
+    "date": "2025-08-22",
+    "mm": 8.08
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x80d9cf63fe40e16f9337367cb52a3641ddc20a3dbdb83d5b1627922e50069cce",
+    "status": "reverted",
+    "date": "2025-08-22",
+    "mm": 7.3
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x4b5673f3daa1aabeecd099b3cc8299504ec88fa32de838bedd957c93e7911dba",
+    "status": "success",
+    "week": 14,
+    "rateBps": 2081
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0xef8dd045774c559cdd832149bb603c41ab86dbe56098d8cf8cc70e886ffb78cd",
+    "status": "success",
+    "week": 14,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x83cc42f642e69299551da18bcf630fae62a572a5f2b5d51dd66af50c7da57789",
+    "status": "reverted",
+    "date": "2025-08-23",
+    "mm": 8.1
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x841a8988ee2be5eb01fdb76699a6c8e3a6a5ee2794dc835a7cc1a063970da203",
+    "status": "reverted",
+    "date": "2025-08-23",
+    "mm": 9.05
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x3ddb1f30cc8189d79160aee84bb9991ca534f4c7c7ac7fe3d23a594476854b1c",
+    "status": "reverted",
+    "date": "2025-08-24",
+    "mm": 11.13
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x4bd18ae34fe7778287b786b430fabcd564803f536cd72e7a42fa28a7096b4355",
+    "status": "reverted",
+    "date": "2025-08-24",
+    "mm": 10
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x82f90b10662d98d5cad5e7453c20bae57e481fb394d8e21cee8ff6879c963ff9",
+    "status": "reverted",
+    "date": "2025-08-25",
+    "mm": 26.8
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x5ff34cfdc79577cdb5802cfa4c58ceb2ac0c70121a75b7084ffff59eefa320fc",
+    "status": "reverted",
+    "date": "2025-08-25",
+    "mm": 21.9
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x6612a541a2118e83e70b0024e8cee8a4704f51bdc0226790786724215ce4516c",
+    "status": "reverted",
+    "date": "2025-08-26",
+    "mm": 16.08
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x4afc527c68d156d534f3162be41493cf6b0e308acdb6e8d5689940d46c79dcdc",
+    "status": "reverted",
+    "date": "2025-08-26",
+    "mm": 13.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x4230548e9dbd97b17638d057d61bdff2d10b47a28fbaabe86f916b67e29f89b9",
+    "status": "reverted",
+    "date": "2025-08-27",
+    "mm": 19.75
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x70cb10ba95131b22f6bf587bb8b7dc1cb46ea2da1d0f2ebe5842771a43920054",
+    "status": "reverted",
+    "date": "2025-08-27",
+    "mm": 7.3
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x2fea6b9301ed1912d0a6aa1950bd862ff4964e3fb4bccfc61ab45c5b4a3d3ef8",
+    "status": "success",
+    "week": 12
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xc9121f1edd537df1b8c0d9307f3454c7ea557aa4e15e2a0f76ab39bfd8dddde5",
+    "status": "reverted",
+    "date": "2025-08-28",
+    "mm": 16.1
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x617a97f17322457709ead94119a0511727ab7cb25ad7181993b5ffd2c313231d",
+    "status": "reverted",
+    "date": "2025-08-28",
+    "mm": 15.99
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xdda4b8de9c6c44ea16fe21c7143ae9d3799979bbcb8aa925f126ded9bbcc7fc0",
+    "status": "reverted",
+    "date": "2025-08-29",
+    "mm": 6.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x1c77a995b0f459d07911cea117a57a127a0cc6cca26b769def57bb9457173713",
+    "status": "reverted",
+    "date": "2025-08-29",
+    "mm": 28.51
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x6e2cbe3946d6cbdde3e35c470a9729597d006bff4190fa30b181364e33c837e5",
+    "status": "success",
+    "week": 15,
+    "rateBps": 2601
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0xcf72e943cff1091a25f638712a5e85a573173eb755e446081935ca21f9bf6139",
+    "status": "reverted",
+    "week": 15,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xac0dd818bbbaf72dffca6e8774cb71a101538431f0757bc922387fade1c69bcf",
+    "status": "reverted",
+    "date": "2025-08-30",
+    "mm": 4.7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x155e88772acb00b0d876f8c6507a4dc855b84903edc45ad3e64f76b9740b035a",
+    "status": "reverted",
+    "date": "2025-08-30",
+    "mm": 7.57
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x6ebe88f7557139f9c49f089d2988e8ff037f1eca53fe1f9c4bad832b694a7126",
+    "status": "reverted",
+    "date": "2025-08-31",
+    "mm": 12.1
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xe9337345919910ae20977e7c2318d641764a570fee1b0e99a4d3772cc7661914",
+    "status": "reverted",
+    "date": "2025-08-31",
+    "mm": 9.1
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xef12404ae73cf32384f019442dc4d7b4d6ebb0b285a0485ce0294bd672d9c0a1",
+    "status": "reverted",
+    "date": "2025-09-01",
+    "mm": 7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x9008d2e290bb7e32409097bfcf347b66a3144b7c2b0f05e9fabd5cf0b805753c",
+    "status": "reverted",
+    "date": "2025-09-01",
+    "mm": 15.63
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xa926af5503cc0a352256bd29550ed7f446bec11093ee3bb44ec4714e54f2cd07",
+    "status": "reverted",
+    "date": "2025-09-02",
+    "mm": 6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xd1d5580a390104db9b281e19eb8882056d3ad60c49ad2e56a546e60e9d47f02d",
+    "status": "reverted",
+    "date": "2025-09-02",
+    "mm": 8.79
+   },
+   {
+    "step": "reportB",
+    "error": "Timed out while waiting for transaction with hash \"0x48107b5f9d0feeb2de251e1129088fa0f802618f1de698c4d47e848d158ddd00\" to be confirmed.",
+    "date": "2025-09-03",
+    "mm": 8.17
+   },
+   {
+    "step": "reportA",
+    "error": "Timed out while waiting for transaction with hash \"0x2e240cadd749c7183b78f4920ee4bfd2e0d2e355a5ae722919886041e1cdf237\" to be confirmed.",
+    "date": "2025-09-03",
+    "mm": 5
+   },
+   {
+    "step": "closeWeek",
+    "error": "Timed out while waiting for transaction with hash \"0xd8b46b457299a8e13db7e5417130b07a88c473563645542c58b3b22d3823a08e\" to be confirmed.",
+    "week": 13
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xbc4c93766928ce6eb6c8aaa514c797ad21bd60d9653d5b41408e603c0d80881e",
+    "status": "reverted",
+    "date": "2025-09-04",
+    "mm": 20.7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x0b3c37b52aa69c3971a23669562f21874bec6afe852cab0f46e5422c7a615e59",
+    "status": "reverted",
+    "date": "2025-09-04",
+    "mm": 6.64
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xa65e1bbed5143b572e1ac310b2c02e90a6d5ef88029f74fa7e2736fdcd2f5e82",
+    "status": "reverted",
+    "date": "2025-09-05",
+    "mm": 35.41
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x162e539cbc0a6d1154a19618ab013b06169c6a199aa6cfdc7b1e41fb8675403a",
+    "status": "reverted",
+    "date": "2025-09-05",
+    "mm": 16.3
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x090c440c42e4d0a5b2d33125c03e9c2baa72df8ebeb98adda3ae9ad6c0cd8e96",
+    "status": "reverted",
+    "week": 16,
+    "rateBps": 3251
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0xe37d4853a8463340b52fc224db7459c6072ea56de46aac6b5de5bfb21b9e9394",
+    "status": "reverted",
+    "week": 16,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xc42f6f8d19cd53ea65065823b9bbfe8e3aace4431cd1b99b8a2faa6aca98d4da",
+    "status": "reverted",
+    "date": "2025-09-06",
+    "mm": 22.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xe701d6ce128fd75378635bdadcac52cb9662b12dbb8399b4fcf09151894df9c7",
+    "status": "reverted",
+    "date": "2025-09-06",
+    "mm": 36.34
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x1d272dd9810d7c7d81e22303231125b667fe331b255ceec8007c88f9a967f3c9",
+    "status": "reverted",
+    "date": "2025-09-07",
+    "mm": 10.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xf473ccac76f9efa5fd3e43e4ad21081a9cad83093e3330f1e3e4ac47237399e1",
+    "status": "reverted",
+    "date": "2025-09-07",
+    "mm": 19.23
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xc6dadfc7d43e95f9584041d0356d7ae2c717fcc9ec46207eec86d91b8989cd89",
+    "status": "reverted",
+    "date": "2025-09-08",
+    "mm": 2.1
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xe205e0c58e10fcb80953a1ffed187912f5c121d828ffb30dee41c1ce29bb8f54",
+    "status": "reverted",
+    "date": "2025-09-08",
+    "mm": 3.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x8ea69ac3b04bda4c295752416d6f743704348971b5484fba232571f4876d94b8",
+    "status": "reverted",
+    "date": "2025-09-09",
+    "mm": 0.12
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x330900c84b7b9917960015e8497dcf9ee0fce0fc9b87b6b1ab1709c4e37f8f62",
+    "status": "reverted",
+    "date": "2025-09-09",
+    "mm": 0.4
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xc960d5e74e1b9a40d9ffca039dd087302226d26d77f2368aad94576d2a8d3099",
+    "status": "reverted",
+    "date": "2025-09-10",
+    "mm": 0.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x919548c494c7a1e15302279c8e841247b00fd6a9773f7ee704b8376bb5ee8fa4",
+    "status": "reverted",
+    "date": "2025-09-10",
+    "mm": 0.11
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0xe367c0960f9e9e8c185a159b29c2d4a5ca9080a8be2e7916bf9541d6f79068eb",
+    "status": "success",
+    "week": 14
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x037fc98cad387efbc0b399b547bc78d3c579c2efd8d5904ce9922de0b58393bd",
+    "status": "reverted",
+    "date": "2025-09-11",
+    "mm": 0.55
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xdbf1529e8667e72b0e5aba2969acc53faf0a86c78c64e1cf6330c9720aad3880",
+    "status": "reverted",
+    "date": "2025-09-11",
+    "mm": 1.5
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x58dd275c5cac1f1ff0e40ed207093adf18416409cabbebf4fcd6f2ddf829394c",
+    "status": "reverted",
+    "date": "2025-09-12",
+    "mm": 2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xdf48ab2a12b9fc02286ab1717f97a807adf98b3fa099b5b4979aacaf95f0bf32",
+    "status": "reverted",
+    "date": "2025-09-12",
+    "mm": 2.93
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0xa7b9ca77779bca4b22fed1d5c6d1272a7cfc8f68318e5ed7197bb0641fb437c2",
+    "status": "reverted",
+    "week": 17,
+    "rateBps": 3314
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0xc671c62541120e593c89e9ee02fa48d5296a361362f3d0ae2f7f6fe9f2e648af",
+    "status": "reverted",
+    "week": 17,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xa0fb5e2e9159c72bc9888df531009c3ebb0cbce65ab7a5a555988ef2c3d12331",
+    "status": "reverted",
+    "date": "2025-09-13",
+    "mm": 13.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xa4a61417d779aea2c263a77a651fe2cead5affd901533ebfd063075228b0ca5d",
+    "status": "reverted",
+    "date": "2025-09-13",
+    "mm": 25.49
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xbcc29df1a09333a373f761371b4058c5a0ae472b56601d008bd2d99cc3beb20b",
+    "status": "reverted",
+    "date": "2025-09-14",
+    "mm": 42
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x18df197a27eb6f5dc5e4d92718dad81c3f35ded431c7f16e24c8bf53e7f514b2",
+    "status": "reverted",
+    "date": "2025-09-14",
+    "mm": 38.53
+   },
+   {
+    "step": "settleSkipped",
+    "day": 112,
+    "dayStatus": 0,
+    "weekEvents": 0
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x775b30eec25ab2b5069109f0209fcbd03e7aceb3dcca74652c1f296e232d4d78",
+    "status": "reverted",
+    "date": "2025-09-15",
+    "mm": 74.47
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x53f61777da20581a40f26ae18591c3d8c6aa898241dac9c0b5f832f32e8aa0b6",
+    "status": "reverted",
+    "date": "2025-09-15",
+    "mm": 34.7
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x82169b40e9351aa0782bda74e6118f086c13fec15596dc1a1d6f802cfd08b8cf",
+    "status": "reverted",
+    "date": "2025-09-16",
+    "mm": 6.8
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x5c5dc65ec8e4d1c4e81ff03ec3e0fe3c5130690189117748a6523cb6632f2c2b",
+    "status": "reverted",
+    "date": "2025-09-16",
+    "mm": 8.89
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x4e28b94299fe1efa6f61bdb14879995d9446f6c53c2deaaf25098f2f83d74976",
+    "status": "reverted",
+    "date": "2025-09-17",
+    "mm": 5.23
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x269b844a462d72d2b3b4fe1fdaf4c84d05d25a13eab4a65778c9aecbacd01076",
+    "status": "reverted",
+    "date": "2025-09-17",
+    "mm": 25.7
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0xfe2c42c75f9533b92aa59f4294f333d000da8c5f7491233403f73ed1633c008a",
+    "status": "success",
+    "week": 15
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xb362112744f8f118fd92249a97a758534022f308e0f7db72c0f92673bc1fd20c",
+    "status": "reverted",
+    "date": "2025-09-18",
+    "mm": 8.5
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xc96513b7267b2259bc38310c8e46469a0536c2e0bf70573a84d70b8881e643a6",
+    "status": "reverted",
+    "date": "2025-09-18",
+    "mm": 18.85
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xf3d447dfe4d78677e5e11c987107563ba9fc99b06500464794329a08c091586f",
+    "status": "reverted",
+    "date": "2025-09-19",
+    "mm": 28.86
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x6e12aed2d372749bc19ac447c4b61ab8909c8e293901a3ec50e4add54e37c390",
+    "status": "reverted",
+    "date": "2025-09-19",
+    "mm": 12.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x4230fe0f71d4aeb2428a3fe1f4f1b4a5727e04f5b1fe5659c834e95b16f0d27f",
+    "status": "reverted",
+    "date": "2025-09-20",
+    "mm": 13.53
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x3c23deb577c05f384e574f65681b0f99435bedf5d6c2eeca8d92d3145471922d",
+    "status": "reverted",
+    "date": "2025-09-20",
+    "mm": 12
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xd5b8f969776e60195fab0c0c058cece47c9b3f2f645d8399e19b50d5293a96f2",
+    "status": "reverted",
+    "date": "2025-09-21",
+    "mm": 10.63
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xfd9c57a0570afc524f8901541d8d54bbe5732f6c8e54daf7178ab09477bb7619",
+    "status": "reverted",
+    "date": "2025-09-21",
+    "mm": 11.9
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x0fcfafa6aceb76b4b0c179a1c22107c13685679fca1b616be8d8a4a4af7f8e94",
+    "status": "reverted",
+    "date": "2025-09-22",
+    "mm": 19.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xc0f7b5000daa48de8d962c6b9274ae82c2901a0b138b8a9c6dff66d1a993c8f4",
+    "status": "reverted",
+    "date": "2025-09-22",
+    "mm": 14.17
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xd63c82dfdd35b74b7bd786853efbbd5aa62bbf19d795c247cb02b11c939754ed",
+    "status": "reverted",
+    "date": "2025-09-23",
+    "mm": 8.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xaecd1e58612e7afe5ad9e40d5b4530e906b0e7ca6fc31aa2ea214f49d24ac5bc",
+    "status": "reverted",
+    "date": "2025-09-23",
+    "mm": 18.28
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x5b209cd1d8afb7027ff50867bd4f54c23392b63d8fd57328145749f18b1d1fa8",
+    "status": "reverted",
+    "date": "2025-09-24",
+    "mm": 3.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x682c044dbad84a503c9066050e78617dac8a1ee7b19f9cfc84c6b11f41be0ac8",
+    "status": "reverted",
+    "date": "2025-09-24",
+    "mm": 2.38
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x2d567b2f6d54bc3a9365e0c0e8bf6e6f88d99359a5d98f3f38c1a153832eba45",
+    "status": "success",
+    "week": 16
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x52d45c2c8fce7889acab9f99b3b7a2a9aaa2fe0fd6203389e6d26ba865a590da",
+    "status": "reverted",
+    "date": "2025-09-25",
+    "mm": 2.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x4fa39b56d35206f203032ed1b9bf4971cbac2d97e9f0061f4f1521eb74b3d1aa",
+    "status": "reverted",
+    "date": "2025-09-25",
+    "mm": 1.78
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xe50216db786b87d7ea809674d185e69136b3da9b09843591c67bbde5d46b4645",
+    "status": "reverted",
+    "date": "2025-09-26",
+    "mm": 2.9
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xbffd4f3f131347669cc2ae88df36c2c6f6ce7cafa6d2344c329c72ff99890b79",
+    "status": "reverted",
+    "date": "2025-09-26",
+    "mm": 5.59
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xc64f899af0c32c6efac100723a9c68475d2fe9fbd4c1fcdda4edaab6c871a882",
+    "status": "reverted",
+    "date": "2025-09-27",
+    "mm": 50.9
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x09eff63da747d9e98dd0603c1c9dbf1d0c8a200414095854bac1998d95010796",
+    "status": "reverted",
+    "date": "2025-09-27",
+    "mm": 44.94
+   },
+   {
+    "step": "settleSkipped",
+    "day": 125,
+    "dayStatus": 0,
+    "weekEvents": 0
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0xd21c5df1f65f23d477ac8b0c68ba1e41fed0faaf97177ca5990513c63c2576ab",
+    "status": "success",
+    "week": 17
+   }
+  ],
+  "unguarded": [
+   {
+    "step": "setUnderwriter",
+    "tx": "https://explorer-test.qday.info/tx/0xec40fa8d4655e39524651339fa5cf5abc9d3579358c9c238841e34f833ea3238",
+    "status": "success"
+   },
+   {
+    "step": "setAttester0",
+    "tx": "https://explorer-test.qday.info/tx/0xa395b00a069a9b01c7718707964d596161ddb194be6f852e580fa057b92cbdc2",
+    "status": "success"
+   },
+   {
+    "step": "setAttester1",
+    "tx": "https://explorer-test.qday.info/tx/0x45c90f18d3e016ffaeb3671b8a4fff623ea976f7c2ad0d7548c3b0bb28a19c8f",
+    "status": "success"
+   },
+   {
+    "step": "addZone",
+    "tx": "https://explorer-test.qday.info/tx/0x8771627e9b07548415a8bb778789cf0564c688f5641aaf661d6f43d60685df06",
+    "status": "success"
+   },
+   {
+    "step": "enroll",
+    "tx": "https://explorer-test.qday.info/tx/0x2ec9d15ddf35de08717e8e922ff6dcc03427d5fbb54ae1aad519154607236e52",
+    "status": "success"
+   },
+   {
+    "step": "approve",
+    "tx": "https://explorer-test.qday.info/tx/0x1c650b1b91ef5d790d9354ec464686946e20a2acd7950700dbe127a6a661bb89",
+    "status": "success"
+   },
+   {
+    "step": "fund",
+    "tx": "https://explorer-test.qday.info/tx/0x4e055e5f77259d2fdd5559eb3d631ed71058f7eb725e994ae711f89a1b2ea2bf",
+    "status": "success"
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x56a12ebb9551c99aed15a3b6330a3cccf0fd63cfbc520ac239d8970013747ee5",
+    "status": "success",
+    "week": 1,
+    "rateBps": 417
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x44cfb388584e78158967695e09a39783db06c6f7d42fc75d740cfd7347f5634b",
+    "status": "success",
+    "week": 1,
+    "riders": 10
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0xb72e77065b1399ea3e4edd6ea0daa64f219fe3ee1b6cafbbed81648d59842a43",
+    "status": "success",
+    "week": 2,
+    "rateBps": 1666
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x6cc109f9204351234727e83ce10399d11d31521b9c81c78ba0ef019a53b723bc",
+    "status": "success",
+    "week": 2,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x2c05a94fb45a0616bc9ee979faaaf44c96e12c56ca8cd935653df0713b5bdcbe",
+    "status": "success",
+    "date": "2025-06-01",
+    "mm": 11.5
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x0e9e1c91477624b6b8c6dbd9b0519a0f029d6d5014eee1575ef46591bb3f1462",
+    "status": "success",
+    "date": "2025-06-01",
+    "mm": 7.89
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x1d42ae92e04a166a44406e047ba05638ceac01d3f51ee5090312e6f3f3ec4ac7",
+    "status": "success",
+    "date": "2025-06-02",
+    "mm": 5.06
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x829ede19920fba19157135f7edb95aedac4493a4976264a9910efa08e4aa3336",
+    "status": "success",
+    "date": "2025-06-02",
+    "mm": 8.8
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xb0d5a686c9d88c064a0990be0a24daf5cb00020277e7d98c7f535cd39ad96071",
+    "status": "success",
+    "date": "2025-06-03",
+    "mm": 11.28
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x429a4873ac203296d0a2f19a5fb41de493ae797eb902e49ed8be1fc772597f48",
+    "status": "success",
+    "date": "2025-06-03",
+    "mm": 12.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xb1b3d0648ab7c3a135d9da0cbcd794b1f2a43d80f6cff3a07e23c5001c8f994c",
+    "status": "success",
+    "date": "2025-06-04",
+    "mm": 6.15
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xe164ec8ad0fb4a3c3100b0df11da881e6526ffed9bc744ac848e5a822cb4e5e3",
+    "status": "success",
+    "date": "2025-06-04",
+    "mm": 4.2
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0xd019177cda1a3809ae291fd4c1aa211cefc09f612634e841eb12883893cdbe48",
+    "status": "success",
+    "week": 0
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x672ed1ce5c0956e83d78c15f392a16a4aadb220621303b3b61c00cf42b04794f",
+    "status": "success",
+    "date": "2025-06-05",
+    "mm": 3.75
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x3d7d2f2c68c7403ee8ef6c9ca163e45d887d6e55d23ddc22cceeb8aa3fdcde74",
+    "status": "success",
+    "date": "2025-06-05",
+    "mm": 1
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x4c91b27da1bb8740e58826ad91cc10e855a1124e1b57c264f7442480f5136bfa",
+    "status": "success",
+    "date": "2025-06-06",
+    "mm": 6.1
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x373916ecfaa9628738cdda536cc7f7c8327daafb67484897bc0721fb8dfac7d6",
+    "status": "success",
+    "date": "2025-06-06",
+    "mm": 11.87
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x548f1527574fe52eeaf8cb8af878c0ede6a67348e5b92ca66d373f52ae8dd1e2",
+    "status": "success",
+    "week": 3,
+    "rateBps": 1
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0xaa1d4a7a162251a9b4333c3ab4796b91f145322dd85c425b323103df1e7b2cb1",
+    "status": "success",
+    "week": 3,
+    "riders": 50
+   },
+   {
+    "step": "reportB",
+    "error": "Missing or invalid parameters.",
+    "date": "2025-06-07",
+    "mm": 15.46
+   },
+   {
+    "step": "reportA",
+    "error": "Missing or invalid parameters.",
+    "date": "2025-06-07",
+    "mm": 7.4
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xa36e3164ad138ac48649cc2c5bba853f3e0b5f357b00a1b7862bef6299f7d722",
+    "status": "reverted",
+    "date": "2025-06-08",
+    "mm": 5.5
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xa1a72d3eb6fc5dc38ac4b96c7eb73e63676de868a36335d7a0e52c2c0a71102f",
+    "status": "reverted",
+    "date": "2025-06-08",
+    "mm": 0.57
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x274d7585e67855c52b8bb2759764839995465e6e2b0366dd87ef3e3c5bf6b15a",
+    "status": "reverted",
+    "date": "2025-06-09",
+    "mm": 0.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x1c1d4aad9d6537e3935fa147d2b45e5cbb3e3ac1946f744096f181b969883f38",
+    "status": "reverted",
+    "date": "2025-06-09",
+    "mm": 0.19
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xa7f065805d1c76a34fa7b039beee5ea253cfad5417e85f99ccde5283db4b0cbb",
+    "status": "reverted",
+    "date": "2025-06-10",
+    "mm": 0.41
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x814dda513f3b5c24ca557d6c219a4b792caf9ae4b3911526ff3879664df13617",
+    "status": "reverted",
+    "date": "2025-06-10",
+    "mm": 0.8
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xe3f24c13b8a2310eb8172fde304cb3864f404f818c28926e3e3bb5f73667e53e",
+    "status": "reverted",
+    "date": "2025-06-11",
+    "mm": 2.94
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xc4862820ad3015b4d486d92eb35cd92adaba6ed5b502972356b0fb976b21390f",
+    "status": "reverted",
+    "date": "2025-06-11",
+    "mm": 1
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x33d3cd18588030587504eb3b415123bc76d7991702c0da58446d7b041ed2f2ca",
+    "status": "success",
+    "week": 1
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x01bf3358d40729b688d054494989a3226bab217e124cfd6bc40792b3be6c42a3",
+    "status": "reverted",
+    "date": "2025-06-12",
+    "mm": 14.24
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x55eefbc519bd8e6a6d7681c09a549d9ea648adb1c229e23a8a0701b3cd4deae5",
+    "status": "reverted",
+    "date": "2025-06-12",
+    "mm": 3.2
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x5259b289d7990e41b22baf52a5285983d2cb266f18da4f2567658cbcdee9781b",
+    "status": "reverted",
+    "date": "2025-06-13",
+    "mm": 57.5
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x96c2bf0b94eb3b39ac6d0847ba34eb9b1bb9dfa32455470a98e47ce004e62d8e",
+    "status": "reverted",
+    "date": "2025-06-13",
+    "mm": 25.31
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0xc0edf8e33e41c4fe356a934d13e1b6967ee74c31068d4f40078a40cf94c253e2",
+    "status": "success",
+    "week": 4,
+    "rateBps": 6764
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x9cc140b5436a546e6ffa3766e4e9e977999751a58f3e04f87ae0f152b1b2c2e2",
+    "status": "success",
+    "week": 4,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x0e4f58788d233f8aedc6a95b5fb42cad305c7e16e1230a0ddca0442fae4d3fa5",
+    "status": "reverted",
+    "date": "2025-06-14",
+    "mm": 35.7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x3e36ce7d451055ab3bbd40649eb686f3e8fdd3b07a2e53ee7cd8545e6e55a815",
+    "status": "reverted",
+    "date": "2025-06-14",
+    "mm": 25.92
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xb82646875427105235d15607d44892e6373c98cc06e9017fa1bcb57408cfad66",
+    "status": "reverted",
+    "date": "2025-06-15",
+    "mm": 47.35
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x887299f18ca34a5e4a7ec05e4ac283f4a8b198fe857614de342ebf56ffdc48be",
+    "status": "reverted",
+    "date": "2025-06-15",
+    "mm": 72.8
+   },
+   {
+    "step": "settleSkipped",
+    "day": 21,
+    "dayStatus": 0,
+    "weekEvents": 0
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xf58df3e81f10d872ac6d0b81f415935e671a402dc45a24e8bb1071e1ecf6914e",
+    "status": "success",
+    "date": "2025-06-16",
+    "mm": 79.7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x67b0fca9e03451c8035e6af30e6f6717af168db6bafa596ed723c6328be41688",
+    "status": "success",
+    "date": "2025-06-16",
+    "mm": 93.66
+   },
+   {
+    "step": "settle",
+    "tx": "https://explorer-test.qday.info/tx/0xf30a0145916a9d837301313714a2c7320bfe4936a80bb3e7fdcfce2e39ea8296",
+    "status": "success",
+    "day": 22
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xb325da4dd49ec399878826462a5e48225da2cc21b186e969d9288f536ebbce11",
+    "status": "success",
+    "date": "2025-06-17",
+    "mm": 24
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x83c2bfd380ea3d82c00c9ed0be71b51a2cec28310ef10d90e7a7fb29d2c04590",
+    "status": "success",
+    "date": "2025-06-17",
+    "mm": 23.92
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x107f453e0321d3e1a56323b703fe01a5861021c2b54aec16ba15a99569f05b5a",
+    "status": "success",
+    "date": "2025-06-18",
+    "mm": 95.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xe5c2793ed612c32508dfbcca3de972a2f3b65ac60a25fffb9838e90797f39525",
+    "status": "success",
+    "date": "2025-06-18",
+    "mm": 88.05
+   },
+   {
+    "step": "settle",
+    "tx": "https://explorer-test.qday.info/tx/0x0778e49f159d2e0410c3f985ed253ecdc20a07b9de6dd480c2751b0540705f04",
+    "status": "success",
+    "day": 24
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0xefbfafaeb1f98d09d27dc3fc32fa87fcb9e9d05d805f85443b749326b624ddb1",
+    "status": "success",
+    "week": 2
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x4aeee972b0ac3cb26725db846f5613039e23473de85322fc56c4b85fff33b991",
+    "status": "success",
+    "date": "2025-06-19",
+    "mm": 50.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x3d2433629f1204f3c76dde3b5c571a599a5ed15bccbee2d7c5c1404a31b44ebd",
+    "status": "success",
+    "date": "2025-06-19",
+    "mm": 55.21
+   },
+   {
+    "step": "settle",
+    "tx": "https://explorer-test.qday.info/tx/0x2f9bce37f4473ccab18dc574ed464e7bc8f8801b2d16cb06b2fe2337478bc63f",
+    "status": "success",
+    "day": 25
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x80720b3780ce5d0e6f3e4fd2b754c4eb328ced5ecfc74632a1b162d37b126293",
+    "status": "success",
+    "date": "2025-06-20",
+    "mm": 16.29
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x8a408018d41396ce3d8cfe8308a1424a670525315e9a4c1ca4ea3e35d5d71b96",
+    "status": "success",
+    "date": "2025-06-20",
+    "mm": 14.7
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0xaa6560f92f09f45a9bf6aadb6a56ac2dd165e6c91e13c0893d8493d99960ff1a",
+    "status": "success",
+    "week": 5,
+    "rateBps": 7773
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x334c0896cf5ea6422245dcb7eb2b27483646f7a25284b1e35d696be6e51e61eb",
+    "status": "success",
+    "week": 5,
+    "riders": 10
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x0808827ec4b2859ed25600ca90a05f992cbc28da04a6923bf5ee445540454b45",
+    "status": "success",
+    "date": "2025-06-21",
+    "mm": 11.84
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xf722d54d6300960d6d3ec9a05b0eafcf30f1e82a4d1d26d6810a2c82c1197acd",
+    "status": "success",
+    "date": "2025-06-21",
+    "mm": 7.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xb0c3da2c6c22ee9602131f6b6d8966fadcdb2f3ae312f70f2b3484ea6dd8940f",
+    "status": "success",
+    "date": "2025-06-22",
+    "mm": 13.85
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xc15c5fa65dfbffc242c7cc33674b65a442d42bbf25ee3a3c979e4be84f834c97",
+    "status": "success",
+    "date": "2025-06-22",
+    "mm": 24
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xf2bf6146fd4a2690fdc1642dd85e7bd17082fa37c4c25f8e2be6a7c35286c8d3",
+    "status": "success",
+    "date": "2025-06-23",
+    "mm": 29.96
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x03d3b622aaef6cf0eed343e94837988ad505c8456078d95cddec8701c58f0c64",
+    "status": "success",
+    "date": "2025-06-23",
+    "mm": 48.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xaaa1b5502146def0995255c18534ea8cde007207f0d740b7babc1719bb392c23",
+    "status": "success",
+    "date": "2025-06-24",
+    "mm": 22.52
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xe00f0853d39b41e32127daee8cf01206057f9bcc0b482d047295058619c0202d",
+    "status": "success",
+    "date": "2025-06-24",
+    "mm": 19.3
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x5376825c7dbe98d73f5325ef2b7dfba54219f3f90a23be89cc6bc658418a6829",
+    "status": "success",
+    "date": "2025-06-25",
+    "mm": 14.7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x6931f78aa8abbc16a01ecdd8561e5cdc99d2181ed1b25367f217bf70910563fd",
+    "status": "success",
+    "date": "2025-06-25",
+    "mm": 10.67
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x7364bc2197051c6e193eb42d30caa1678736dc95d19ca80566021965ac765cf3",
+    "status": "success",
+    "week": 3
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xc8c54ef4eff9fa05d591718c7c24a838778dd4119de440a3eadd705e60402fc8",
+    "status": "success",
+    "date": "2025-06-26",
+    "mm": 23.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x70faefc5b0b310b59932915adb23d608e99c8e6b69f2b6dab273621ec21aa9ae",
+    "status": "success",
+    "date": "2025-06-26",
+    "mm": 16.88
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x2a5c461d96a676a180da546c6f2c4c17aa1d1318f3c12b48f1374cbee06d2ca9",
+    "status": "success",
+    "date": "2025-06-27",
+    "mm": 20.06
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xb8f75bcc097cdd198b389c9c88202ab3a68afbde669bb2d14546ec7ef08f4e33",
+    "status": "success",
+    "date": "2025-06-27",
+    "mm": 11.4
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x9a249d1565dfd70b3acfb0048db9b4a7cfb8e3fdffaeb95405c5e9520611d06f",
+    "status": "success",
+    "week": 6,
+    "rateBps": 6410
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x6b835f8306732e208a877b95dff7cfc9a252327c9ecbd734453888a355e2583a",
+    "status": "success",
+    "week": 6,
+    "riders": 10
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x555f816a419c2066177806156891d81fef39f9809259eaf120277cf51d12df56",
+    "status": "success",
+    "date": "2025-06-28",
+    "mm": 12.15
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x0f748023241ddb125fe6ec58baee31bcc96ed3b08441d66acdaa2717d73adb62",
+    "status": "success",
+    "date": "2025-06-28",
+    "mm": 28.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x6266d8360b52207d50ac1a0cb33c1a409eaeecffe3e99a0fda2a8cdcb09cab24",
+    "status": "success",
+    "date": "2025-06-29",
+    "mm": 12.81
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x29b607a4283a189fdbd0721b1881310439b022af397cd5eb68915d059b1cdbd6",
+    "status": "success",
+    "date": "2025-06-29",
+    "mm": 15.8
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xc48376fdc106ac212f5cb1c56432ddc088155e8760ffdb5547ca26de4e75c713",
+    "status": "success",
+    "date": "2025-06-30",
+    "mm": 27.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x2c5ccda7728991565ed13ba92a0e8014c573f7cfac4c1c8cf0322a310ef2c365",
+    "status": "success",
+    "date": "2025-06-30",
+    "mm": 16.89
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x74324377ae891af120f3fcc73f728ae53307b5e82234d77a2001730a93c5ea45",
+    "status": "success",
+    "date": "2025-07-01",
+    "mm": 37.1
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xbb5f1d7b93e9dfbcee2a4206f9f662417db358f25b1dd35b7a331ce44a799885",
+    "status": "success",
+    "date": "2025-07-01",
+    "mm": 21.23
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x754316bfe47c374be4734339193a91e8d81917314928dc4c145de049f173decd",
+    "status": "success",
+    "date": "2025-07-02",
+    "mm": 33.7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x35b7043aabf2037619a52655ce3b715e794bc2331df5781d887cfef25f6bb5fd",
+    "status": "success",
+    "date": "2025-07-02",
+    "mm": 32.22
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x2cff5589d2de35e30e7507e37e22a48d26c81ac9bea7a9272c0a33c266ad3488",
+    "status": "success",
+    "week": 4
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x1c0980350ad09fa01edadcc7512ef94431d6148cc7d60ba6589ff166025010d1",
+    "status": "success",
+    "date": "2025-07-03",
+    "mm": 24
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x63aef8e3ada1cdd13eb8069f53e32dc5400f3d13023ddb1011d595c51047a3b2",
+    "status": "success",
+    "date": "2025-07-03",
+    "mm": 36.59
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x4ffa819369df0a3da2fbdc3d48e6f75b8bf5446f66a03ab726d60671c6339dbf",
+    "status": "success",
+    "date": "2025-07-04",
+    "mm": 27.31
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xc527c0dee1d20e6b8759472fdcbb7b7c66fed2b8710a2edec485ca242a238864",
+    "status": "success",
+    "date": "2025-07-04",
+    "mm": 20.2
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x64193288ca56aad767803e17d4f1767e0b5683fc10bf128204c6fea6aec6db07",
+    "status": "success",
+    "week": 7,
+    "rateBps": 9495
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x3d6a10addb5038126cd27104afd88e1e218c99b22a9b1c94de9236525f22b07a",
+    "status": "success",
+    "week": 7,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xfd31222e3ac263117c219611e1b9f2992c2bb70d063a2aa792dc0a3be740ec1c",
+    "status": "success",
+    "date": "2025-07-05",
+    "mm": 39.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x00a0fd9a699fed69be3dbea9731a58725f7fbc385e6d0f4aca9ecfbf722bdc49",
+    "status": "success",
+    "date": "2025-07-05",
+    "mm": 42.63
+   },
+   {
+    "step": "settle",
+    "tx": "https://explorer-test.qday.info/tx/0x855ca88dec071f83f0b2fcf9790d0be15cd9680d31c6a81744ec8ee15d62ebcd",
+    "status": "success",
+    "day": 41
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x58babe6e36f9c59f278c7553988b4be443ba84b3d4ab709f3431b9df9514cc0f",
+    "status": "success",
+    "date": "2025-07-06",
+    "mm": 30.2
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x02874abbd1db496f59aff21d7680bf344bbed2c14d9ea51264f55e3c774dce16",
+    "status": "success",
+    "date": "2025-07-06",
+    "mm": 27.8
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x7d75b7bdd884f1328292db1cb4ad72c363e8a54f6a355efb6347471586eca4b2",
+    "status": "success",
+    "date": "2025-07-07",
+    "mm": 14.49
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x758dcb996e7692450b5f84dc9451e5abf887f3a4ad78659dcbe8e2e19b20f609",
+    "status": "success",
+    "date": "2025-07-07",
+    "mm": 4.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xf2250ac94ca66e73abf2f30c50403d7b65acd42e6fbd0a5d80a26a5dee6da346",
+    "status": "success",
+    "date": "2025-07-08",
+    "mm": 8.2
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x330d8c481cc80b7c84520a7f270d5732a7e8e3d76c40adf982fb94d6238265ba",
+    "status": "success",
+    "date": "2025-07-08",
+    "mm": 4.6
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xcd66c99d9c73222003cf0c81fd660d51439552e06df47330ed4bafe92bcf8a82",
+    "status": "success",
+    "date": "2025-07-09",
+    "mm": 15.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xde9127dd20dfed6e214dcfe83f9dd0d181a2b32e208cfa536eb3478320dd7f9f",
+    "status": "success",
+    "date": "2025-07-09",
+    "mm": 16.02
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x048e662626349baafd44b05c80a4e61f98fce6a42d8319cfafcd57a200754a63",
+    "status": "success",
+    "week": 5
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xd4cb09971ad8edd6a31deb965818bbb3492d87804e46e8aca92bbd6656a1b2b9",
+    "status": "success",
+    "date": "2025-07-10",
+    "mm": 7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xc61df34a99d611fb41db0b2b67fd386a619335173b85db05b970b23ffe58e489",
+    "status": "success",
+    "date": "2025-07-10",
+    "mm": 9.58
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x1e63faa156388a87272bb97e0585087b8c71d3eb4f8042950f694307dc0b4ba9",
+    "status": "success",
+    "date": "2025-07-11",
+    "mm": 12.23
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x4126ad93b6e04ba73e5dca592d829a7658a07eb6ca49f5014a4b7afde913af03",
+    "status": "success",
+    "date": "2025-07-11",
+    "mm": 5.7
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x6b90efc9552321c0db96b9f5c475792668b5dbe9ea8ad78cbad5153a058cc5fd",
+    "status": "success",
+    "week": 8,
+    "rateBps": 7111
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x184609267344b18ce33d42a418bb50a1e5542dcc691d643c9e55c91df7cdf2f2",
+    "status": "success",
+    "week": 8,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x01e6ca96e67bea499105bd5a1b50bb2ce56265035c3c6c42bab6587ae0b519ea",
+    "status": "reverted",
+    "date": "2025-07-12",
+    "mm": 4.8
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x703fc14c3689b078f597c3db1729acd2fc2926c2d00cb55a3cde36cd3a9b8b7d",
+    "status": "reverted",
+    "date": "2025-07-12",
+    "mm": 11.73
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xd38b572cf48e215c05c9f95407e0031dff517275fa6da0ceadfe2dc202c7a0b0",
+    "status": "success",
+    "date": "2025-07-13",
+    "mm": 11.93
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x97540f0a51fd9f7806ab8a7afe30ba70eeb2fa7b83ccfc106f1c16f9ff839fb8",
+    "status": "success",
+    "date": "2025-07-13",
+    "mm": 18
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x037b96ebd8d2f5a8539c70cdd0bdafb4a33a233bc996c50f577f3bc4d9b339f4",
+    "status": "success",
+    "date": "2025-07-14",
+    "mm": 50.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xc20da734f880fe0f548414c609e980a79fd797518ed08c7c002a6a8fbb54f887",
+    "status": "success",
+    "date": "2025-07-14",
+    "mm": 31.44
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xdd082867f62e82a412f2653cbaf93a465a267904442df441ae81909760a6b9e3",
+    "status": "success",
+    "date": "2025-07-15",
+    "mm": 14.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x2d723d16b43b201e79fe822e58fe6be5349521ae276722da99676f74b4e60a3c",
+    "status": "success",
+    "date": "2025-07-15",
+    "mm": 39.11
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xad8619a42797b1762fc0c4eae8e6ce77cc0a9ecc43d414151c8b69cfd12b559d",
+    "status": "success",
+    "date": "2025-07-16",
+    "mm": 6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x17fd182d958219abbaecb3f9f7d8e33549035917afd1f00c13a8ced636254b97",
+    "status": "success",
+    "date": "2025-07-16",
+    "mm": 9.19
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x46e7930b2e7299b8f4629b466f1d8e1a78ad29c261a496e04f9c4fef16445134",
+    "status": "success",
+    "week": 6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xdcf5d7ff2e1846e0eee648e055ef324a1c96a610b067c1a2508a64f7aa32b35f",
+    "status": "success",
+    "date": "2025-07-17",
+    "mm": 2.21
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xa5021b1e05b1c1ffc21bd81cec5652afeaef03f439c0970769620fd94e48e111",
+    "status": "success",
+    "date": "2025-07-17",
+    "mm": 4.7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x53ce96d14817ba4040a93e395766901c93c0ceaf0c2b9562e6caf8486d13b01a",
+    "status": "success",
+    "date": "2025-07-18",
+    "mm": 2.04
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xd153077aa04158f0f6027d9f090ceeca991c10e18ec4090127ef106cd0f518f1",
+    "status": "success",
+    "date": "2025-07-18",
+    "mm": 3.2
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x7d59563854a52cdbb50d9b4605a726174bab43b15745dca1e83d6b3e3e888ab4",
+    "status": "success",
+    "week": 9,
+    "rateBps": 4518
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x78e6a76d1a7889b0f909621af94f1cfcbb0e801f633e80ae4cf3e4d55e485d32",
+    "status": "success",
+    "week": 9,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x353442dd5b00066c970808dfbb9cdd801fece28a5fc539e90511c2c29cb385ff",
+    "status": "success",
+    "date": "2025-07-19",
+    "mm": 6.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x35741b79f91268c6bbb5419e6a30ccfb6d34c6fdae324637d1efbcd22915be4c",
+    "status": "success",
+    "date": "2025-07-19",
+    "mm": 6
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x10e8fa8ba21508a74ce74c98768bae88492cc39aa02b04409b576dbef1b2659c",
+    "status": "success",
+    "date": "2025-07-20",
+    "mm": 11.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x867f581236b96fc6f114c4484dd0690ab66ca8980f97e8561db8f075b69b09e1",
+    "status": "success",
+    "date": "2025-07-20",
+    "mm": 22
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x47547403d0bd33442d0317117fb51e2f2409f5bafc2929fa09b1bb535f86cbe3",
+    "status": "success",
+    "date": "2025-07-21",
+    "mm": 47.27
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xc0a9b88308df9f70b26530aebfbe269e2a79374e9594bf485ecfaeb4d2a8f75c",
+    "status": "success",
+    "date": "2025-07-21",
+    "mm": 21.5
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xe773bfa75db81b73fd6050b8f7f6121046d6a1b7fe0dcbe7e74bf761b8730bd9",
+    "status": "success",
+    "date": "2025-07-22",
+    "mm": 35.44
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xdca805c4ec2816dd90204c0bb1766ca2c6f2c5d31f26d301eac5dd4c0b418542",
+    "status": "success",
+    "date": "2025-07-22",
+    "mm": 23.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x17aa8175465c3c888c0bce9441dbe9b8ba018551bfef627b6bd3e1414999ebde",
+    "status": "success",
+    "date": "2025-07-23",
+    "mm": 53.02
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x098bd73827c9bb8934a1d990aab97b99398010ff1daabebb6919ce60b02a32da",
+    "status": "success",
+    "date": "2025-07-23",
+    "mm": 11.2
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x3bac068ae1e99800cae13e7cb42af64669216eb8d996c61cc774dfe9d44b1c5e",
+    "status": "success",
+    "week": 7
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xce12f9d2ead43dccf7819aaa16579feca6949aaff074ca73e557d38d30a5ff1e",
+    "status": "reverted",
+    "date": "2025-07-24",
+    "mm": 25
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xc11b3ccb98ec43e3ebf40030f2ecab44f2e884a732e4ca649bb7833a4e8a5d27",
+    "status": "reverted",
+    "date": "2025-07-24",
+    "mm": 41.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xa29fd072a650346c0bbfc85c2438de0f6ebb5c022fe9517c94ceb468aa58dae3",
+    "status": "reverted",
+    "date": "2025-07-25",
+    "mm": 57.88
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xa78532286d60e95b082f6346f1c63f22d7de7bad7edc01dce89eb5fb22368762",
+    "status": "reverted",
+    "date": "2025-07-25",
+    "mm": 31.1
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0xd17a7e4fe1f845a2aa7bb580b94e6dec83b3629da8a42ae5b1e30af16a52c6ca",
+    "status": "success",
+    "week": 10,
+    "rateBps": 4910
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x27957865961444d3598632549b4e69a1bda85343fa0574d9a504b6e3b4ee8c69",
+    "status": "success",
+    "week": 10,
+    "riders": 10
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xf85dfeecc9a142ccbccd8afc394da86197df19c60f7c802151fdf37bae52c325",
+    "status": "reverted",
+    "date": "2025-07-26",
+    "mm": 54.89
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x1046a70d711e44d58bf6635d6226f8be8ca86602445937a57a7e0bb49bfb6e83",
+    "status": "reverted",
+    "date": "2025-07-26",
+    "mm": 18.2
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x91541bd265cf1b94592cff2dd893df2d075c0ea9b5a43eac314e0c513b0ce67a",
+    "status": "reverted",
+    "date": "2025-07-27",
+    "mm": 8.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x52d3d81ed41bdc5f8e5bda04e54561594a13300d4249b02633a68e4fe9ca1b48",
+    "status": "reverted",
+    "date": "2025-07-27",
+    "mm": 27.16
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xf45597582f6aa71fe9f0c6072b579aa8fd6b4544ef66695a2d7e042dcad911ea",
+    "status": "reverted",
+    "date": "2025-07-28",
+    "mm": 8.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x07ef6191e94fc81601e39b7f84c14b11f709ee0ebd246bc33d3b7f69dbc2c243",
+    "status": "reverted",
+    "date": "2025-07-28",
+    "mm": 16.23
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xce03b797ef96af040eb927a00ae7a65e15d20f0ada93156f0d93164b8d38fb26",
+    "status": "reverted",
+    "date": "2025-07-29",
+    "mm": 14.29
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xbe5847837a8304da5ca349d99e8c0ea505da7afb1adc0caba6dfdcd6d78a648f",
+    "status": "reverted",
+    "date": "2025-07-29",
+    "mm": 11.1
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xced55e5f1e6b998f643a93eeead02343a84eab7702772ae45a14b000b2a72bd9",
+    "status": "reverted",
+    "date": "2025-07-30",
+    "mm": 4.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x808efdb13851828724067ae46aa3bcd95fb5667209e6fb72b2de84cf216bc6cb",
+    "status": "reverted",
+    "date": "2025-07-30",
+    "mm": 9.63
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x7a6e59975be9869bdd2792de2040ad8db0d171631ee8b856385f2bd95b298346",
+    "status": "success",
+    "week": 8
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x578fc6a76d73f192f16699ad3680aea726b2c9c0166f9882119d0dda302b50fa",
+    "status": "reverted",
+    "date": "2025-07-31",
+    "mm": 3.7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x508e3d9d2dae196a3a2c202f9b228a68ff708989b121ed9033dcea6aece0de63",
+    "status": "reverted",
+    "date": "2025-07-31",
+    "mm": 6.84
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x542fd9d2e3aa2070803e18c9c67251491adb51dc3d6f83423dbfe24b75f7c93d",
+    "status": "reverted",
+    "date": "2025-08-01",
+    "mm": 5.1
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x0caed66c168c5a2776371903171f3989f069263180b2e7005835ca9608852a89",
+    "status": "reverted",
+    "date": "2025-08-01",
+    "mm": 3.94
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0xcbfb94e740ad53b3bc617850b6781dee41e25d4a8d3b1e18953823e247e4c162",
+    "status": "success",
+    "week": 11,
+    "rateBps": 2081
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0xa05c6591f4a65e6d34f7d70bb615d34e9edec63c69bb43c8f16e9d62526b744f",
+    "status": "success",
+    "week": 11,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x81a92f4373ff4d0c7405b54c4a83faf6cf987e63b1264ce189b04b19727ad5df",
+    "status": "reverted",
+    "date": "2025-08-02",
+    "mm": 8.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xab2766fde05dc87b0b9678ae482affabd58af1f7b6b09cbaac9f26dca04e2404",
+    "status": "reverted",
+    "date": "2025-08-02",
+    "mm": 6.59
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x6e7a1e1f8ad3b5c6bfd4561482da96e8e51f9c677040556f57201bb442b33c9e",
+    "status": "reverted",
+    "date": "2025-08-03",
+    "mm": 4.35
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xa3fcd8210e6a0ca994c3dc09946934fea1a2b709e3dafe7e89f486f4c3d9fc88",
+    "status": "reverted",
+    "date": "2025-08-03",
+    "mm": 3.6
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x02ff5eb931659d475291d122635021148206e005c0816c9986968d328441731b",
+    "status": "success",
+    "date": "2025-08-04",
+    "mm": 3.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x195dfeb50616378086b904a35522cf6b80abb6d2140d33dcdb618087f9860ed5",
+    "status": "success",
+    "date": "2025-08-04",
+    "mm": 1.83
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xc4ac86cd805f37f0658b7bd7d28b7978d06f8fc32c25203604adc7362486e34f",
+    "status": "success",
+    "date": "2025-08-05",
+    "mm": 3.5
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xdd3732c73f38b26936b04c8d5ab709ed5b7c33e62609733d028de16e49d21984",
+    "status": "success",
+    "date": "2025-08-05",
+    "mm": 3.74
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x5bc25afadc8fc8dba07ba0ca2772174eb69989992cc36de31512c81336cfa440",
+    "status": "success",
+    "date": "2025-08-06",
+    "mm": 4.55
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x554e6fc143321eb8e74e5f688a16f41eb8add5062d8411538121b4edc8a70bc5",
+    "status": "success",
+    "date": "2025-08-06",
+    "mm": 1.3
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0xc186882e228b6dea5a9c318b5d9ae4cd5a9110e18cf3bec91a00ff51c0f7576c",
+    "status": "success",
+    "week": 9
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xf9feb681e188f8a6576dc10e2d46b1ada633fd8c65645ebf2f18618426faef79",
+    "status": "success",
+    "date": "2025-08-07",
+    "mm": 4.13
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x6b96bc8bf965c36c5d31bb1aa99b01f627551a30c1f7d91be9145fd7d7d313ce",
+    "status": "success",
+    "date": "2025-08-07",
+    "mm": 3.4
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xe1f80229cda017134c7fa468f428c5fe9309a2af0ee8cd16667338a175daff53",
+    "status": "success",
+    "date": "2025-08-08",
+    "mm": 3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x6645c7bf1b319b03ee88e6fbeda4cd7c141e0a8bd2a9c838b762777b517f1ea9",
+    "status": "success",
+    "date": "2025-08-08",
+    "mm": 3.4
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x3959a7af52c6b82bf8520ec8cc059ba4b401f7ab1f48a004a768ed893e45ff15",
+    "status": "success",
+    "week": 12,
+    "rateBps": 1666
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0xd5ca8cb5c985cb594419c146717c9203ff0ba19260bed5327baa5faddb82a094",
+    "status": "success",
+    "week": 12,
+    "riders": 10
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x4d1ec879f9f31b47f508e7c07408ef94e155f0e707f835214a6edcf36aafd3ab",
+    "status": "success",
+    "date": "2025-08-09",
+    "mm": 9.14
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xa102b7ed79fbdf035df7bc4cf55050e177171252ad56620a8b6b2d287993dc56",
+    "status": "success",
+    "date": "2025-08-09",
+    "mm": 1.4
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x94c8ade60b9272cab9abc3234b344203fc0b5047746706509ff4072170b7002d",
+    "status": "success",
+    "date": "2025-08-10",
+    "mm": 4.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x1ad6f328fe65484e3d0531f40a3fe08b518a470248705733c1efb95bfd9a7ad6",
+    "status": "success",
+    "date": "2025-08-10",
+    "mm": 11.53
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xd2a0ab2471882c41821f4baf5cac2989812d90106eb27a7154fb1b02c625d172",
+    "status": "success",
+    "date": "2025-08-11",
+    "mm": 4.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xa9dade4d8302899147652e88907d050364aeaa707f6bdfd596ca6c8c0316823d",
+    "status": "success",
+    "date": "2025-08-11",
+    "mm": 13.59
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x354ac65e2dab0066dfbfbfa17450d1f341d826aeda3fe0b63231632cbfae9c4b",
+    "status": "success",
+    "date": "2025-08-12",
+    "mm": 5.51
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x5d715a958296226f11d2f7a01e6d70dc1a055a84e8bfc43990d56d3c56d6da5c",
+    "status": "success",
+    "date": "2025-08-12",
+    "mm": 4.5
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x82fd0ef80c5959486226f5104b93f2a6e70276a92ea78e76f6f496eb65bf70ef",
+    "status": "success",
+    "date": "2025-08-13",
+    "mm": 15.7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x4c50faeb3c3781d2c8c0caf8926aeb9bac56ba36c4568278bf6bc37ac1696209",
+    "status": "success",
+    "date": "2025-08-13",
+    "mm": 26.15
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0xb6f8ab9909f50a105e586fc06acb674afa7327686570d5476fa84054f7e1ce15",
+    "status": "success",
+    "week": 10
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x910823a164db058a333d817b381aeae398a47b2f951a95a7ede70c3744bc191a",
+    "status": "success",
+    "date": "2025-08-14",
+    "mm": 20.51
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x887d52ce82d03d9ee9b30919de7d0a68bae2970657e60f897f67f64b6d720f1a",
+    "status": "success",
+    "date": "2025-08-14",
+    "mm": 60.7
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x5df8a16f9edf71c3f125e06c13f2041d9ec706dd04af2500a6a457f0e3bdd64b",
+    "status": "success",
+    "date": "2025-08-15",
+    "mm": 20.1
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xb4da65aa151280391763565c28c271d266981ac2eca3bb98afc993b5def3c784",
+    "status": "success",
+    "date": "2025-08-15",
+    "mm": 53.06
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0xa8f7facf87dd4c0c39120643d2ab789e3091e9bacd0ad79001bd19cdc82b3081",
+    "status": "success",
+    "week": 13,
+    "rateBps": 1666
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x1009ab93fec65fe688ab0948aed36e57bdcc6a4b73f92feaac24c5c2ca956158",
+    "status": "success",
+    "week": 13,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x1ca460ac7d1d280583d30bfae3075697cbb1ecbe6c088cd2ce5e857eee25b355",
+    "status": "success",
+    "date": "2025-08-16",
+    "mm": 30.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xffaf23e1f48382046b6230060625afdf7d38574a9ede6374f1d20a431babb26c",
+    "status": "success",
+    "date": "2025-08-16",
+    "mm": 69.3
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x21e9deef562e43ed2aea8fe87c4279d1834671535031cb43cf619b4b680d3b34",
+    "status": "success",
+    "date": "2025-08-17",
+    "mm": 18.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x0a81eaa697a95ebfff7e31e2d9bc405ef23816d6eb0dbf9190317e4db43d22b5",
+    "status": "success",
+    "date": "2025-08-17",
+    "mm": 60.78
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x45220992352ca78278c67683a1feb0aa1c2d2469ab1f733a4c7025ea2fa35fad",
+    "status": "success",
+    "date": "2025-08-18",
+    "mm": 151.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x5add2761aaebe47cb203ddcfe8b70fd329814875f1019395471b424fba1596ae",
+    "status": "success",
+    "date": "2025-08-18",
+    "mm": 96.42
+   },
+   {
+    "step": "settle",
+    "tx": "https://explorer-test.qday.info/tx/0x3ced8de7328a823f94a3234a199379048081b1d1a24f801aafa75d263b7be284",
+    "status": "success",
+    "day": 85
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xf918df03028a638717b13519b376ddab6c0244252582c40132edd54a9beee3e2",
+    "status": "success",
+    "date": "2025-08-19",
+    "mm": 142.85
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xc55b57d356201afe67c1003258da9e4141d26c7dc8c27f7f8c7c42188f24a912",
+    "status": "success",
+    "date": "2025-08-19",
+    "mm": 114.9
+   },
+   {
+    "step": "settle",
+    "tx": "https://explorer-test.qday.info/tx/0x2b23ec8f3fabf45811e1f059bbed6568b6fdd5d4d9721a5af918bc18119796c7",
+    "status": "success",
+    "day": 86
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x124645f33a9e1974b2ea49999c638ed7f25e687f0a80f22d0e119c2628e31698",
+    "status": "success",
+    "date": "2025-08-20",
+    "mm": 68
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xfca357430c6756c1df0081f52e15f7a1224ce1789e0cd32693f4f826885fb0be",
+    "status": "success",
+    "date": "2025-08-20",
+    "mm": 69.09
+   },
+   {
+    "step": "settle",
+    "tx": "https://explorer-test.qday.info/tx/0xbe8b8e9f2046303f1000f1f7e1c642a5bc8c62a2c83be4d7ea36e7006eef2108",
+    "status": "success",
+    "day": 87
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x040852c90d2fd3664e03c0c170e9c13e10308ac661ed53ce53581d3c70dcddd3",
+    "status": "success",
+    "week": 11
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x8bd1f3e7121e031e0f2bb98b656f9d5f0e8cf9c2fb5a7d219604bc1d159a5c0c",
+    "status": "reverted",
+    "date": "2025-08-21",
+    "mm": 10.82
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x5e0d7f8ddb7ddb88f3599b47a39c6500a906eab269f2ef408218a6f12596989c",
+    "status": "reverted",
+    "date": "2025-08-21",
+    "mm": 12.3
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xa28a8774e92748a0b115a3e0f6f160297dfb6803f9b5406413cea84de9c10827",
+    "status": "reverted",
+    "date": "2025-08-22",
+    "mm": 7.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xbf7916ede9652cf75973ac70a1b563b1f0053b9b473430f1a0b1ba38a2ed9019",
+    "status": "reverted",
+    "date": "2025-08-22",
+    "mm": 8.08
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x55af0ac543f04c155066c09b61ba115c98de4617daaa43e97871aa11f23adcd8",
+    "status": "success",
+    "week": 14,
+    "rateBps": 2081
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0xca4c8c0a10a9deee202904c15c7f0b37fe23c7ea0df5088f5bac6d195dba6dda",
+    "status": "success",
+    "week": 14,
+    "riders": 10
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x8b501c7add5dccd320f6d081fa4b1414207a07fcd89a2385c373d92be6b34d25",
+    "status": "reverted",
+    "date": "2025-08-23",
+    "mm": 9.05
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xaa325b894977be5cb6b31dd852febf15ebfc77df9e1929789da689213615575b",
+    "status": "reverted",
+    "date": "2025-08-23",
+    "mm": 8.1
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xf49d1a54d76c8f48477766efda04d5e595bd88d2a150e490340f6c0bae20add1",
+    "status": "reverted",
+    "date": "2025-08-24",
+    "mm": 10
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x953e28d7557397dbf3dc8bd8f2f0f6a2621c62b1f9bf6ac19b56a9d145dcb1ac",
+    "status": "reverted",
+    "date": "2025-08-24",
+    "mm": 11.13
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xb219200d10c745fa0f7663f63e15dc290cdbd60a6833e9d3e9f9828c607fc3fa",
+    "status": "reverted",
+    "date": "2025-08-25",
+    "mm": 21.9
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x19aa9c8b6f93002bcc3ab5d6e7e292ab67b913f8dfa1b08064427bd2e487ab8e",
+    "status": "reverted",
+    "date": "2025-08-25",
+    "mm": 26.8
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x7484a901b615468d6431f225569420a2cc810c40f8097903b72902e5401fb94a",
+    "status": "reverted",
+    "date": "2025-08-26",
+    "mm": 16.08
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xa78ea8a94d6881bb90363b2b1deef914eda36e3dae15d85a4470459a543cab89",
+    "status": "reverted",
+    "date": "2025-08-26",
+    "mm": 13.3
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x29e8ed0b280a78a8b2c614e9b8be37d6b6ed452020cebd13d4c1504c071d39bd",
+    "status": "reverted",
+    "date": "2025-08-27",
+    "mm": 7.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xc4952ad3d4a3b6ce2346b247c8ea1abcfb920e3654f7648dbf3df1c28d3e79d4",
+    "status": "reverted",
+    "date": "2025-08-27",
+    "mm": 19.75
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0xe08abd01ce98b8a3319d52e383094780e42ccb3215f0dd95b5cb40b0ee8d984a",
+    "status": "success",
+    "week": 12
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xaac4a4edf23fe6dd0ab902578d2371a84e79b3ed9742b9b3fd07c897dd1b72b8",
+    "status": "reverted",
+    "date": "2025-08-28",
+    "mm": 16.1
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x8152eb8dbff92e94325c5a0cfb8945540316c50f32749cec1d848afb0a014112",
+    "status": "reverted",
+    "date": "2025-08-28",
+    "mm": 15.99
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x92747a849654e6fdbf79cb7b35479f86fe8e88678024fa8d66b0464736f54117",
+    "status": "reverted",
+    "date": "2025-08-29",
+    "mm": 28.51
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x772f780dad530fc5e657138ce4365a97eb7ddff60ae00de85e554a74471147bd",
+    "status": "reverted",
+    "date": "2025-08-29",
+    "mm": 6.6
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0x51cdbc982d0ee9de5bbb98332c76fde8c0ee887e38e7fc6e19112c01e7bdc670",
+    "status": "success",
+    "week": 15,
+    "rateBps": 3314
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0xd3583660d58fb9209a869f575ddea98bf67b771eeeafa18e8b6d6e018f02eb4c",
+    "status": "reverted",
+    "week": 15,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x3c44f721a702791bf057c28695fa083693c31ed36d3d1b88809f7e21a5f08a48",
+    "status": "reverted",
+    "date": "2025-08-30",
+    "mm": 4.7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xd1b4ea410805f18c29096f7127e304cd4bade773166a7c4a11f26653c498b4b7",
+    "status": "reverted",
+    "date": "2025-08-30",
+    "mm": 7.57
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x2a4e2247fd8e5971fb3f50c058348497c5dd0fadb1b3a1ec04a1cdd3aa85815f",
+    "status": "reverted",
+    "date": "2025-08-31",
+    "mm": 12.1
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xe72824b3a697d9e229f0367b6f772ecbd677a67f9b39f33771e2908999f61861",
+    "status": "reverted",
+    "date": "2025-08-31",
+    "mm": 9.1
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x3c7d0e689e3eb12587a2cd4b7114be10e8e84573280ff780367eecf9551e0529",
+    "status": "reverted",
+    "date": "2025-09-01",
+    "mm": 15.63
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xe8cd711a5542aad15a6476010ffae12a52aa3752ae4ce43b6b31ca7b96408859",
+    "status": "reverted",
+    "date": "2025-09-01",
+    "mm": 7
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x3115f481d2893917636a2407c001baf91bddb7e36b983b14988c9c6e55d13f1e",
+    "status": "reverted",
+    "date": "2025-09-02",
+    "mm": 6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x54d231fd82783b9d9e9ccfb0e2321d104ab8a8d4c416cdb112a89c1aa2d0cf1e",
+    "status": "reverted",
+    "date": "2025-09-02",
+    "mm": 8.79
+   },
+   {
+    "step": "reportB",
+    "error": "Timed out while waiting for transaction with hash \"0xe3e6de09b850dba6b4c2df17845c93f0546462f48e3397ee6496663e1f2658be\" to be confirmed.",
+    "date": "2025-09-03",
+    "mm": 8.17
+   },
+   {
+    "step": "reportA",
+    "error": "Timed out while waiting for transaction with hash \"0xd66c7b11b65616b9bbaf1c8c3313279e4f03d2819b85b97075c4b1cb1670bb36\" to be confirmed.",
+    "date": "2025-09-03",
+    "mm": 5
+   },
+   {
+    "step": "closeWeek",
+    "error": "Timed out while waiting for transaction with hash \"0x60e137b8ab22b3cdb0c422b1f7ef3ae1945130360d59678c841a5e0415851b7c\" to be confirmed.",
+    "week": 13
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x8ccf9841ba19831e7e3159964cd0b61950cb9e17f2571ae295d6e810182569a6",
+    "status": "reverted",
+    "date": "2025-09-04",
+    "mm": 6.64
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x276f9c2da51d3948cccff0eb7b994c4a46083527debde1b8b9d7cb89a933319b",
+    "status": "reverted",
+    "date": "2025-09-04",
+    "mm": 20.7
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x00741911a0cbb94ce53337525e1d55f517db931dd61ee53bce8c24312c1f5c15",
+    "status": "reverted",
+    "date": "2025-09-05",
+    "mm": 16.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xacd3eb8eb64f7df1f594dabfb33083fe0606add6e684cd9de9db024e082b3fd3",
+    "status": "reverted",
+    "date": "2025-09-05",
+    "mm": 35.41
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0xbcda4177d51764a6bbbd921f2798f4215d6dfe2133dc0eaf54d7adaa0486a0e1",
+    "status": "reverted",
+    "week": 16,
+    "rateBps": 4910
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0x84987fdd9f388e46c6b0bd0a9001fee41c679a497a5714d54b10e173defb9cb4",
+    "status": "reverted",
+    "week": 16,
+    "riders": 10
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xaf08539bcf392a101cbc0884f68e4649633b58db4c5a35c7cf840c8088d7c2ad",
+    "status": "reverted",
+    "date": "2025-09-06",
+    "mm": 36.34
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x2c7994ef42b95ef2106f67225a2ba6e987f81a0901cdc08431f11b926b41afc3",
+    "status": "reverted",
+    "date": "2025-09-06",
+    "mm": 22.4
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x07f0e6c2f7c660797ee64c0560f483071e9354cdc7d7d02fa21d52a8e972a7e4",
+    "status": "reverted",
+    "date": "2025-09-07",
+    "mm": 10.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xf4d07af6fd38129991e0ed77adb70eef05cd95f18316d94f3cea7221609675bd",
+    "status": "reverted",
+    "date": "2025-09-07",
+    "mm": 19.23
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x2172d38394938659c6bd4e3ddfc138fc34ee22fb336a59b1e77bb809146753eb",
+    "status": "reverted",
+    "date": "2025-09-08",
+    "mm": 3.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x63105c3a69356bed15e231085bff6754fc0635421d29754f28e1d79cccb00366",
+    "status": "reverted",
+    "date": "2025-09-08",
+    "mm": 2.1
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xf90147ed708d2cbaf34b6395df51bb932eb712286d845269805595761d717325",
+    "status": "reverted",
+    "date": "2025-09-09",
+    "mm": 0.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x03f60a7fdaf4716a80ae5036362fc0cd94c86e273cd2065f741a2665cdcee99b",
+    "status": "reverted",
+    "date": "2025-09-09",
+    "mm": 0.12
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xe6054d937752766dc248894217e3477480327e4aa5d8d233b4952cc855522bc2",
+    "status": "reverted",
+    "date": "2025-09-10",
+    "mm": 0.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xe9692cba497a920dbd2ee292c6d07ac9d23071868827c57c5b118aa4f013a6da",
+    "status": "reverted",
+    "date": "2025-09-10",
+    "mm": 0.11
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0xf95498394e40739cbc33fdb174046a7e5f7f98706c4626511b96fb69bc3a28b3",
+    "status": "success",
+    "week": 14
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xdeb95e6b755477e3a5bf6dee87bda070237f714c5bbe7c1cef58de6a0ff66c05",
+    "status": "reverted",
+    "date": "2025-09-11",
+    "mm": 1.5
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xb8df3c5b39af8620287bc3263608ce56ab5eeebd583a991ab5849030b0593298",
+    "status": "reverted",
+    "date": "2025-09-11",
+    "mm": 0.55
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xb463b312745e29d6ed895b3502b719bd24a584e8fdefa8a21121f93e5f930589",
+    "status": "reverted",
+    "date": "2025-09-12",
+    "mm": 2.93
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x31c4bb1d6d926663cfb10db2eb2f2e5f2cf242cd192ba9e4dc761e6a905c9a8d",
+    "status": "reverted",
+    "date": "2025-09-12",
+    "mm": 2
+   },
+   {
+    "step": "quote",
+    "tx": "https://explorer-test.qday.info/tx/0xc4581fe67d22b374a6ce4983e81fe7e637997eb7769f8fe4768552c23565d591",
+    "status": "reverted",
+    "week": 17,
+    "rateBps": 3314
+   },
+   {
+    "step": "buyCover",
+    "tx": "https://explorer-test.qday.info/tx/0xadbf6fade03030174df2c890475cbeee27aadc16f90fab90c974517f8a50b2e9",
+    "status": "reverted",
+    "week": 17,
+    "riders": 10
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x25562e53203457d85150c9b743ca3a926f8748b23006d177f3b857d92383af81",
+    "status": "reverted",
+    "date": "2025-09-13",
+    "mm": 13.6
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x57a1c2f4c422ce322a0ee6404c69ed736913e773e7205e16162fefded65c503b",
+    "status": "reverted",
+    "date": "2025-09-13",
+    "mm": 25.49
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x8b8303c298d6abdb023c74ac6c4697ab0f4dcebb023258b2e7c9a46332e9e63a",
+    "status": "reverted",
+    "date": "2025-09-14",
+    "mm": 38.53
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xf0b6b8a172f069bcede582c0bf3f94393e35e8b352272d328f06eb534cc841ff",
+    "status": "reverted",
+    "date": "2025-09-14",
+    "mm": 42
+   },
+   {
+    "step": "settleSkipped",
+    "day": 112,
+    "dayStatus": 0,
+    "weekEvents": 0
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x5e6f1ef569ce6c0cee3fd3b6b6a51381770be92d7e1a74c148bde8ac24632616",
+    "status": "reverted",
+    "date": "2025-09-15",
+    "mm": 74.47
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x23427d7a6d562aaed3c8ff057540c5863d2e2224614a97175236a29a05ce80a8",
+    "status": "reverted",
+    "date": "2025-09-15",
+    "mm": 34.7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x3ea483a60e93f1d9e4fde4ed795fe9a15a68aa0d19c0318958ef3fc3e86882be",
+    "status": "reverted",
+    "date": "2025-09-16",
+    "mm": 8.89
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xb1b3f6a2bbd27a6742ac654ddbd10e39fc4a120f9b6c553af1bfd35fb281e4b5",
+    "status": "reverted",
+    "date": "2025-09-16",
+    "mm": 6.8
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x0452e5827a2ebac812755e46e288fc8691d157458cc2b83c32211ffd8f00b61f",
+    "status": "reverted",
+    "date": "2025-09-17",
+    "mm": 25.7
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xd45d9e7229e3bf4f7dc3d58275d0b435f6cf9c721477f3395b507f4e00da4980",
+    "status": "reverted",
+    "date": "2025-09-17",
+    "mm": 5.23
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x667ee76b8cf44fc9d8dac58df386421c681a9e047b30dac35a2135094988af83",
+    "status": "success",
+    "week": 15
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x96503448722a60dfe2511a3aebfe123efcc22ea65d7478fd6d3772a6f3da5f08",
+    "status": "reverted",
+    "date": "2025-09-18",
+    "mm": 8.5
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x415023b3874081fa7579153aa4ae6c1a9f8be05050d174b223c2569b89b09310",
+    "status": "reverted",
+    "date": "2025-09-18",
+    "mm": 18.85
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xcb1fd819d329cac2ce42a3c4f812328208d39e331d5c5aa447a495de72f28160",
+    "status": "reverted",
+    "date": "2025-09-19",
+    "mm": 12.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xdd2de44ce0e94f993433ba15093cfff970d1aaca031ad433f7662189e7a46873",
+    "status": "reverted",
+    "date": "2025-09-19",
+    "mm": 28.86
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xcbbb27e59ce5c01f03df2dd99db08d75b79b14a2b684bf2b077b08989f877405",
+    "status": "reverted",
+    "date": "2025-09-20",
+    "mm": 13.53
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x656f392e3a542387a5da0ca6397c8bde4f3c7af09ae7d7ab8be1d99cd96716d1",
+    "status": "reverted",
+    "date": "2025-09-20",
+    "mm": 12
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x5acbc3ab4aec3ba5daa1184abd6c7da83c98157e29892a6a8e8c08db71b3874e",
+    "status": "reverted",
+    "date": "2025-09-21",
+    "mm": 11.9
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x8263868af89a0613d05294e96b2c4f7c7948bd8d17eef01dfdbce7f23c7e0513",
+    "status": "reverted",
+    "date": "2025-09-21",
+    "mm": 10.63
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x26579a956baf614c202618c98a3a96c7cdd0e1c1e67eb49fed0a3090684ba941",
+    "status": "reverted",
+    "date": "2025-09-22",
+    "mm": 19.4
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x201a6479a277c218e62e846e4bbb7659a2e0e6352da4ab1bfe98e34561353d4e",
+    "status": "reverted",
+    "date": "2025-09-22",
+    "mm": 14.17
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x0e592bd7465feecd8c8103bbcd8151f579a45975f63e2ac1fcadf9d709f1e797",
+    "status": "reverted",
+    "date": "2025-09-23",
+    "mm": 18.28
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xf3465948dc90ff2fb5b259de9b26048a5e54767f5c89a520a484f8fcc99899e9",
+    "status": "reverted",
+    "date": "2025-09-23",
+    "mm": 8.2
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x952cb56c3030ada13f375a88a1907bf812001eed32d01688befd6d2ea062f66a",
+    "status": "reverted",
+    "date": "2025-09-24",
+    "mm": 3.3
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0xa3ab4b06e2f68da081bd874e6d0a8711614d7938b9828bca696f6c4d947bd112",
+    "status": "reverted",
+    "date": "2025-09-24",
+    "mm": 2.38
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0x9d6893571983a33f8339b9aa7f969ae07ad89e7bfd0bbc851da4cf9c2d32f7fb",
+    "status": "success",
+    "week": 16
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x92efcade3f5258a36ee66d62e3007ff025222a92f948ed55535960199364dac4",
+    "status": "reverted",
+    "date": "2025-09-25",
+    "mm": 2.2
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x9eb0720c08fc050f9b565e71e2ee7e5f3621ab56394e699c4c566bf9187e4d61",
+    "status": "reverted",
+    "date": "2025-09-25",
+    "mm": 1.78
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x9fd659378be7b0f7e37e98dc8f5f5fcc96ca69ff622885a941892c90f4d82ebf",
+    "status": "reverted",
+    "date": "2025-09-26",
+    "mm": 5.59
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0xb66b1f7881a73723ac6296e14426482928f1dc6426f7decaf28f8803acee2ae9",
+    "status": "reverted",
+    "date": "2025-09-26",
+    "mm": 2.9
+   },
+   {
+    "step": "reportB",
+    "tx": "https://explorer-test.qday.info/tx/0x2f1ccf174d52ca0d6548b71785443cd23534943314536d8aa34df373119be26d",
+    "status": "reverted",
+    "date": "2025-09-27",
+    "mm": 44.94
+   },
+   {
+    "step": "reportA",
+    "tx": "https://explorer-test.qday.info/tx/0x255044c73abda6c51b2e2f1391c93571a5394bc6f11d9396997cef8777654d12",
+    "status": "reverted",
+    "date": "2025-09-27",
+    "mm": 50.9
+   },
+   {
+    "step": "settleSkipped",
+    "day": 125,
+    "dayStatus": 0,
+    "weekEvents": 0
+   },
+   {
+    "step": "closeWeek",
+    "tx": "https://explorer-test.qday.info/tx/0xcc2e139d8ee25e77bc2671dacd6a661d025a4f1f32b92c1f97d02651f79c4731",
+    "status": "success",
+    "week": 17
+   }
+  ]
+ }
+}
