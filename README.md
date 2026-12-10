@@ -114,7 +114,7 @@ cd web && npm ci && npm run dev
 | Live pool | [`0x7b4C4A559645E3872D59875674bb9b2528895689`](https://explorer-test.qday.info/address/0x7b4C4A559645E3872D59875674bb9b2528895689) |
 | Attack lab pool | [`0xe682f14ea7277abfc9074e94e92b5f097d35c57f`](https://explorer-test.qday.info/address/0xe682f14ea7277abfc9074e94e92b5f097d35c57f) |
 | Underwriter agent (ERC-8004) | #1877, owner `0x4e0B1F3934062B4d4e22b0B7b412cA006601644a` |
-| Replay pools (guarded / unguarded) | _filled in after the replay_ |
+| Replay pools (guarded / unguarded), on rpUSD play money | [`0x6dec…1f2d`](https://explorer-test.qday.info/address/0x6dec04667979f7aa1152683fd5b8ea93e5942f1d) / [`0x85ef…9f6a`](https://explorer-test.qday.info/address/0x85ef744ecde877fcb0cf1cc264181affe7759f6a) |
 | tUSD8 | `0x456569838f1d43009A91ebA4263147Afd7233483` |
 
 Every transaction from the replay and the attack runs is listed in [PROOF.md](PROOF.md).
