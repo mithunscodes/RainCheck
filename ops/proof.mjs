@@ -35,10 +35,12 @@ md += `## Monsoon replay (guarded vs unguarded)\n\n`;
 if (replay) {
   const s = replay.summary;
   md += `${s.season}, ${s.from} to ${s.to}: real daily rain from Open-Meteo (source A) and NASA POWER (source B), signed and submitted day by day, on two copies of the same contract. The underwriter was prompt-injected in week 3 and priced cover at 1 bp.\n\n`;
+  const unit = s.playMoney ? "rpUSD" : "tUSD8";
+  if (s.playMoney) md += `The replay pools run on [ReplayUSD](https://explorer-test.qday.info/address/${s.token}) (rpUSD), a no-value token anyone can mint, so a whole season fits on testnet. Same 6 decimals as tUSD8. The live pool and the attack lab use real tUSD8.\n\n`;
   md += `| | Guarded (RainCheck caps on) | Unguarded (caps off) |\n| --- | --- | --- |\n`;
   md += `| Pool | ${addr(s.pools.guarded)} | ${addr(s.pools.unguarded)} |\n`;
-  md += `| Paid to riders (tUSD8) | ${usd(s.guarded.paid)} | ${usd(s.unguarded.paid)} |\n`;
-  md += `| Promised but never paid (tUSD8) | ${usd(s.guarded.unpaid)} | **${usd(s.unguarded.unpaid)}** |\n`;
+  md += `| Paid to riders (${unit}) | ${usd(s.guarded.paid)} | ${usd(s.unguarded.paid)} |\n`;
+  md += `| Promised but never paid (${unit}) | ${usd(s.guarded.unpaid)} | **${usd(s.unguarded.unpaid)}** |\n`;
   md += `| Transactions | ${s.guarded.txs} | ${s.unguarded.txs} |\n`;
   md += `| Refused by the contract | ${s.guarded.revertedOrRefused} | ${s.unguarded.revertedOrRefused} |\n\n`;
   for (const mode of ["guarded", "unguarded"]) {
