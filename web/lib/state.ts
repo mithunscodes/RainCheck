@@ -42,6 +42,17 @@ export type PoolView = {
 
 const fmt = (x: bigint) => x.toString();
 
+type Ev = { name: string; tx: string; block: string; args: Record<string, string> };
+const memory = new Map<string, Map<string, Ev>>();
+const backfilled = new Set<string>();
+function remember(addr: string, e: Ev) {
+  if (!memory.has(addr)) memory.set(addr, new Map());
+  memory.get(addr)!.set(`${e.tx}:${e.name}:${e.args.zoneId ?? ""}:${e.args.day ?? ""}:${e.args.source ?? ""}`, e);
+}
+function seen(addr: string): Ev[] {
+  return [...(memory.get(addr)?.values() ?? [])].sort((a, b) => Number(BigInt(b.block) - BigInt(a.block)));
+}
+
 export async function readPool(address: Address): Promise<PoolView> {
   const { pub } = clients();
   const r = <T,>(functionName: string, args: readonly unknown[] = []) =>
@@ -124,15 +135,26 @@ export async function readPool(address: Address): Promise<PoolView> {
       toBlock: latest,
     })
     .catch(() => []);
-  const recent = logs
-    .slice(-30)
-    .reverse()
-    .map((l: any) => ({
-      name: l.eventName as string,
-      tx: l.transactionHash as string,
-      block: String(l.blockNumber),
-      args: Object.fromEntries(Object.entries(l.args ?? {}).map(([k, v]) => [k, String(v)])),
-    }));
+  const toEv = (l: any) => ({
+    name: l.eventName as string,
+    tx: l.transactionHash as string,
+    block: String(l.blockNumber),
+    args: Object.fromEntries(Object.entries(l.args ?? {}).map(([k, v]) => [k, String(v)])),
+  });
+  // The RPC only serves ~1,000 blocks per getLogs (~28 min on Aevum), so keep every event we have
+  // seen in memory, and on a cold start walk back once to find the latest quotes and their rationale.
+  for (const l of logs) remember(address, toEv(l));
+  if (!backfilled.has(address)) {
+    backfilled.add(address);
+    let to = latest > FROM_BLOCK_LOOKBACK ? latest - FROM_BLOCK_LOOKBACK - 1n : -1n;
+    for (let i = 0; i < 120 && to > 0n && !seen(address).some((e) => e.name === "QuotePosted"); i++) {
+      const from = to > FROM_BLOCK_LOOKBACK ? to - FROM_BLOCK_LOOKBACK : 0n;
+      const older = await pub.getLogs({ address, events: events.map((e) => parseAbiItem(e)), fromBlock: from, toBlock: to }).catch(() => []);
+      for (const l of older) remember(address, toEv(l));
+      to = from - 1n;
+    }
+  }
+  const recent = seen(address).slice(0, 30);
 
   return {
     address,
