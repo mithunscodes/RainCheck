@@ -1,0 +1,56 @@
+# Daily oracle + keeper for the live pool, and a weekly underwriter run.
+# Repository secrets: POOL_ADDRESS, RELAYER_PK, SOURCE_A_PK, SOURCE_B_PK, UNDERWRITER_PK, DEPLOYER_PK (payer for weekly cover)
+# Optional for the AI underwriter: AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY (Bedrock, us-east-1). Without them it prices by formula.
+name: oracle
+on:
+  schedule:
+    - cron: "20 1 * * *"   # 01:20 UTC daily: yesterday's rain from both sources, then settle
+    - cron: "20 7 * * *"   # 07:20 UTC daily: NASA POWER often lands later in the day; retry, then settle
+    - cron: "0 12 * * 3"   # Wednesday 12:00 UTC: price next week, platform buys cover
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "attest | keeper | underwrite | cover"
+        default: "attest"
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: agent
+    env:
+      POOL_ADDRESS: ${{ secrets.POOL_ADDRESS }}
+      RELAYER_PK: ${{ secrets.RELAYER_PK }}
+      SOURCE_A_PK: ${{ secrets.SOURCE_A_PK }}
+      SOURCE_B_PK: ${{ secrets.SOURCE_B_PK }}
+      UNDERWRITER_PK: ${{ secrets.UNDERWRITER_PK }}
+      DEPLOYER_PK: ${{ secrets.DEPLOYER_PK }}
+      RIDERS: ${{ vars.RIDERS }}
+      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+      AWS_REGION: us-east-1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: agent/package-lock.json
+      - run: npm ci
+      - name: Daily attest + keeper
+        if: github.event.schedule == '20 1 * * *' || github.event.schedule == '20 7 * * *' || inputs.job == 'attest'
+        run: |
+          SOURCE=0 npx tsx src/scripts/attest.ts || true
+          SOURCE=1 npx tsx src/scripts/attest.ts || true
+          npx tsx src/scripts/keeper.ts
+      - name: Keeper only
+        if: inputs.job == 'keeper'
+        run: npx tsx src/scripts/keeper.ts
+      - name: Weekly underwrite + cover
+        if: github.event.schedule == '0 12 * * 3' || inputs.job == 'underwrite' || inputs.job == 'cover'
+        run: |
+          if [ -z "$AWS_ACCESS_KEY_ID" ]; then export NO_LLM=1; fi
+          if [ "${{ inputs.job }}" != "cover" ]; then npx tsx src/scripts/underwrite.ts; fi
+          npx tsx src/scripts/buyCover.ts
