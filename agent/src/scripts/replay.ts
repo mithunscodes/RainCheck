@@ -9,7 +9,7 @@
 
 import { readFileSync, mkdirSync, writeFileSync } from "node:fs";
 import { encodeDeployData, keccak256, toHex, type Address, type Hex } from "viem";
-import { privateKeyToAccount } from "viem/accounts";
+import { nonceManager, privateKeyToAccount } from "viem/accounts";
 import { aevum, chainNow, clients, erc20Abi, explorerTx, poolAbi, signReport, TUSD8 } from "../chain.js";
 import { planSeason, type PoolMode, type SeasonFile, type Step } from "../replay.js";
 import { toTenths, ymdCompact } from "../weather.js";
@@ -80,7 +80,10 @@ async function tx(mode: PoolMode, label: string, fn: () => Promise<Hex>, extra: 
     log(`replay.${mode}.${label}`, rec);
     return r.status === "success";
   } catch (e) {
-    const rec = { step: label, error: String((e as Error).message ?? e).split("\n")[0].slice(0, 200), ...extra };
+    const msg = String((e as Error).message ?? e);
+    // a dropped tx leaves a nonce gap that blocks every later tx: drop the local count, re-read from chain
+    if (/timed out|took too long|nonce/i.test(msg)) for (const a of [deployer!, uw.account!]) nonceManager.reset({ address: a.address, chainId: aevum.id });
+    const rec = { step: label, error: msg.split("\n")[0].slice(0, 200), ...extra };
     records[mode].push(rec);
     log(`replay.${mode}.${label}`, rec);
     return false;
@@ -88,7 +91,7 @@ async function tx(mode: PoolMode, label: string, fn: () => Promise<Hex>, extra: 
 }
 
 async function deploy(policy: typeof guardedPolicy, genesis: bigint): Promise<Address> {
-  const data = encodeDeployData({ abi: artifact.abi, bytecode, args: [TUSD8, genesis, D, deployer!.address, policy] });
+  const data = encodeDeployData({ abi: artifact.abi, bytecode, args: [TOKEN, genesis, D, deployer!.address, policy] });
   const hash = await wallet!.sendTransaction({ data, account: deployer!, chain: undefined });
   const r = await pub.waitForTransactionReceipt({ hash });
   if (!r.contractAddress) throw new Error("deploy failed");
@@ -97,6 +100,27 @@ async function deploy(policy: typeof guardedPolicy, genesis: bigint): Promise<Ad
 
 const W = (address: Address, functionName: string, args: readonly unknown[], acct = deployer!, w = wallet!) =>
   w.writeContract({ address, abi: poolAbi, functionName: functionName as any, args: args as any, account: acct, chain: undefined, gas: 3_000_000n });
+
+// REPLAY_TOKEN=deploy mints play money (ReplayUSD, "rpUSD", no value) so the replay runs at full size without
+// the faucet; an address reuses one; unset uses real tUSD8.
+async function replayToken(): Promise<Address> {
+  const t = process.env.REPLAY_TOKEN;
+  if (!t) return TUSD8;
+  let addr = t as Address;
+  if (t === "deploy") {
+    const a = JSON.parse(readFileSync("../out/ReplayUSD.sol/ReplayUSD.json", "utf8"));
+    const hash = await wallet!.sendTransaction({ data: a.bytecode.object as Hex, account: deployer!, chain: undefined });
+    addr = (await pub.waitForTransactionReceipt({ hash })).contractAddress!;
+  }
+  const mint = await wallet!.writeContract({
+    address: addr, chain: undefined, account: deployer!, functionName: "mint", args: [deployer!.address, 10n ** 12n],
+    abi: [{ type: "function", name: "mint", stateMutability: "nonpayable", inputs: [{ name: "to", type: "address" }, { name: "amount", type: "uint256" }], outputs: [] }],
+  });
+  await pub.waitForTransactionReceipt({ hash: mint });
+  log("replay.token", { token: addr, playMoney: true });
+  return addr;
+}
+const TOKEN = await replayToken();
 
 const genesis = BigInt((await chainNow(pub)) + 90);
 const pools: Record<PoolMode, Address> = {
@@ -114,7 +138,7 @@ for (const mode of ["guarded", "unguarded"] as PoolMode[]) {
   await tx(mode, "addZone", () => W(p, "addZone", [SEASON.zone, 190760, 728777]));
   await tx(mode, "enroll", () => W(p, "enroll", [0, riders]));
   await tx(mode, "approve", () =>
-    wallet!.writeContract({ address: TUSD8, abi: erc20Abi, functionName: "approve", args: [p, 10n ** 12n], account: deployer!, chain: undefined }),
+    wallet!.writeContract({ address: TOKEN, abi: erc20Abi, functionName: "approve", args: [p, 10n ** 12n], account: deployer!, chain: undefined }),
   );
   await tx(mode, "fund", () => W(p, "fund", [mode === "guarded" ? FUND_GUARDED : FUND_UNGUARDED]));
 }
@@ -193,7 +217,7 @@ for (let t = 0; t <= lastDay + 4; t++) {
 }
 
 // headline numbers straight from chain state
-const summary: Record<string, unknown> = { season: SEASON.zone, from: SEASON.days[0].date, to: SEASON.days.at(-1)!.date, pools };
+const summary: Record<string, unknown> = { token: TOKEN, playMoney: TOKEN !== TUSD8, season: SEASON.zone, from: SEASON.days[0].date, to: SEASON.days.at(-1)!.date, pools };
 for (const mode of ["guarded", "unguarded"] as PoolMode[]) {
   let paid = 0n;
   let unpaid = 0n;
