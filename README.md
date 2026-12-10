@@ -89,7 +89,7 @@ cd agent && npm ci && npm test
 cp .env.example .env   # fill in keys and POOL_ADDRESS
 npx tsx src/scripts/underwrite.ts --dry        # price next week without posting
 npx tsx src/scripts/fetchSeason.ts Mumbai 2025-06-01 2025-09-27
-SEASON=../data/mumbai-2025-06-01.json DAY_SECONDS=20 npx tsx src/scripts/replay.ts
+SEASON=../data/mumbai-2025-06-01.json REPLAY_TOKEN=deploy DAY_SECONDS=20 npx tsx src/scripts/replay.ts
 
 # web
 cd web && npm ci && npm run dev
@@ -111,8 +111,9 @@ cd web && npm ci && npm run dev
 
 | Contract | Address |
 | --- | --- |
-| Live pool | _filled in after deploy_ |
-| Attack lab pool | _filled in after deploy_ |
+| Live pool | [`0x7b4C4A559645E3872D59875674bb9b2528895689`](https://explorer-test.qday.info/address/0x7b4C4A559645E3872D59875674bb9b2528895689) |
+| Attack lab pool | [`0xe682f14ea7277abfc9074e94e92b5f097d35c57f`](https://explorer-test.qday.info/address/0xe682f14ea7277abfc9074e94e92b5f097d35c57f) |
+| Underwriter agent (ERC-8004) | #1877, owner `0x4e0B1F3934062B4d4e22b0B7b412cA006601644a` |
 | Replay pools (guarded / unguarded) | _filled in after the replay_ |
 | tUSD8 | `0x456569838f1d43009A91ebA4263147Afd7233483` |
 
@@ -123,6 +124,7 @@ Every transaction from the replay and the attack runs is listed in [PROOF.md](PR
 - **Basis risk.** Each zone is one ~10 km grid cell. It can pour on one street and stay dry at the grid point. Two sources and a 35 mm trigger reduce false triggers, not missed ones.
 - **Both rain sources run on our infrastructure.** They use different providers and keys, but a production pool needs independent attesters (for example the platform, a weather company and a rider union each running one).
 - **Testnet scale.** The faucet gives 1 tUSD8 a day, so payouts are fractions of a cent. The maths is the same at any scale.
+- **The replay runs on play money.** The replay pools use `ReplayUSD` (rpUSD), a no-value token anyone can mint, so a whole season fits on testnet. The live pool and the attack lab use real tUSD8.
 - **Replay prices from climate only.** Archived ensemble forecasts for 2025 aren't freely available, so the replay underwriter prices from 10-year history; live pricing adds the ensemble.
 - **Payouts loop over riders.** Up to 50 riders per purchase keeps `settle` well under the block gas limit; production would batch or use a pull model.
 - **Regulation.** Phase 1 is a platform-funded "rain allowance", a worker benefit rather than insurance. Phase 2 goes through a licensed insurer as fronting carrier.
