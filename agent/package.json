@@ -1,0 +1,32 @@
+{
+  "name": "raincheck-agent",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "underwrite": "tsx src/scripts/underwrite.ts",
+    "attest": "tsx src/scripts/attest.ts",
+    "keeper": "tsx src/scripts/keeper.ts",
+    "replay": "tsx src/scripts/replay.ts",
+    "fetch-season": "tsx src/scripts/fetchSeason.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/bedrock-sdk": "^1.3.0",
+    "@anthropic-ai/sdk": "^1.19.0",
+    "@aws-sdk/client-bedrock-runtime": "^3.1188.0",
+    "viem": "^2.58.10",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "type": "module",
+  "private": true
+}
