@@ -1,0 +1,13 @@
+node_modules/
+out/
+cache/
+broadcast/
+.env
+.env.*
+!.env.example
+out-replay/*.tmp
+ops/state-anvil.env
+.next/
+ops/lab-anvil.env
+ops/agent-anvil.json
+*.tsbuildinfo
