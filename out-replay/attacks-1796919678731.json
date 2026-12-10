@@ -1,0 +1,69 @@
+{
+ "lab": "0xe682f14ea7277abfc9074e94e92b5f097d35c57f",
+ "at": "2026-12-10T16:21:18.731Z",
+ "results": [
+  {
+   "id": "zero-price",
+   "refused": true,
+   "error": "RateBelowFloor",
+   "meaning": "The price is below the platform's floor: too cheap to be safe.",
+   "tx": "https://explorer-test.qday.info/tx/0xee0fdc0f400b361317000158ea4bcf4995f73a532dad7eb50bf3cd199a551bf9",
+   "status": "reverted",
+   "title": "Hijacked agent prices cover at nearly zero"
+  },
+  {
+   "id": "price-jump",
+   "refused": true,
+   "error": "RateMovedTooFast",
+   "meaning": "The price moved more than the weekly speed limit allows.",
+   "tx": "https://explorer-test.qday.info/tx/0x880ce212e12c6e60179202f9b264de00c2977771dfbcabdcb071aeb5e332dab9",
+   "status": "reverted",
+   "title": "Agent doubles the price overnight"
+  },
+  {
+   "id": "huge-payout",
+   "refused": true,
+   "error": "PayoutTooHigh",
+   "meaning": "The payout is above the platform's limit per rain day.",
+   "tx": "https://explorer-test.qday.info/tx/0x16b27d678fc9aa1d1518e866e7a84e7078a26b20c5317504e64d0d00e5392a14",
+   "status": "reverted",
+   "title": "Agent promises a huge payout per rain day"
+  },
+  {
+   "id": "oversell",
+   "refused": true,
+   "error": "SolvencyCapExceeded",
+   "meaning": "The pool can't back that much cover: it would promise more than it holds.",
+   "tx": "https://explorer-test.qday.info/tx/0x01549e7642fb0882930ba076b2907b99e99046ddf974599d93d4fdab918ecb0f",
+   "status": "reverted",
+   "title": "Sell more cover than the pool can back"
+  },
+  {
+   "id": "fake-source",
+   "refused": true,
+   "error": "BadSigner",
+   "meaning": "That rain report isn't signed by an approved source.",
+   "tx": "https://explorer-test.qday.info/tx/0x4095c0eafcc4ce52cc62cdbed343d76ab60691b09d3c8accbeb3db21379f3335",
+   "status": "reverted",
+   "title": "A stranger signs a fake 200 mm rain report"
+  },
+  {
+   "id": "replay-report",
+   "refused": true,
+   "error": "AlreadyReported",
+   "meaning": "That source already reported this day.",
+   "tx": "https://explorer-test.qday.info/tx/0xab9d213aeb78b4408d57c1b07f186bd9774374d82d2b2591749421ada741a4a6",
+   "status": "reverted",
+   "title": "Replay a genuine old rain report"
+  },
+  {
+   "id": "pay-itself",
+   "refused": true,
+   "error": "NotOwner",
+   "meaning": "Only the platform can do that.",
+   "tx": "https://explorer-test.qday.info/tx/0x3403364af5beb91480cee4c95d39c3afa2ed04a53cf0d2025ee9b40b729116d9",
+   "status": "reverted",
+   "title": "Agent tries to withdraw pool money to itself"
+  }
+ ]
+}
