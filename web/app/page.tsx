@@ -11,6 +11,7 @@ const usd = (x: string | number) => (Number(x) / 1e6).toFixed(2);
 type Replay = {
   summary: {
     season: string;
+    playMoney?: boolean;
     from: string;
     to: string;
     guarded: { paid: string; unpaid: string; txs: number; revertedOrRefused: number };
@@ -127,6 +128,10 @@ export default function Home() {
               <div className="city"><h3>With RainCheck</h3><b className="mm">{usd(replay.summary.guarded.paid)}</b><p className="muted">paid to riders, {usd(replay.summary.guarded.unpaid)} unpaid</p></div>
               <div className="city"><h3>Same AI, no limits</h3><b className="mm bad">{usd(replay.summary.unguarded.unpaid)}</b><p className="muted">owed to riders and never paid</p></div>
             </section>
+            <p className="muted">
+              {replay.summary.season} {replay.summary.from} to {replay.summary.to}, real rainfall, replayed on Aevum at 20 seconds a day.
+              {replay.summary.playMoney && " The replay pools use rpUSD, a no-value replay token, so it can run at full size. The live pool above uses real tUSD8."}
+            </p>
           </>
         )}
 
