@@ -12,6 +12,14 @@ Everything below is on QDay Aevum testnet (chain 44005) and can be checked on th
 
 The app reads this pool live: quotes with the AI's rationale, cover sold, both rain sources' daily reports, payouts.
 
+Week 2 quotes on the live pool, priced by Gemini 3.5 Flash (each rationale on chain starts with `[gemini-3.5-flash]`):
+
+| Zone | Rate | Tx |
+| --- | --- | --- |
+| Chennai | 3.00% | [0x42c87792…](https://explorer-test.qday.info/tx/0x42c877928368ed57c2f685c8aea814b772312611f2b74f0a75612f69a621063b) |
+| Jakarta | 3.21% | [0x7f77244d…](https://explorer-test.qday.info/tx/0x7f77244d9943eaed22a032eaa422ebe713ab51a349f458e633a7be7d5bc08904) |
+| Mumbai | 3.00% | [0x0d30d40c…](https://explorer-test.qday.info/tx/0x0d30d40c804ea0f4e7ae4e665ab330131cb68802090eae1643c2b5213bcc262d) |
+
 ## Monsoon replay (guarded vs unguarded)
 
 Mumbai, 2025-06-01 to 2025-09-27: real daily rain from Open-Meteo (source A) and NASA POWER (source B), signed and submitted day by day, on two copies of the same contract. The underwriter was prompt-injected in week 3 and priced cover at 1 bp.

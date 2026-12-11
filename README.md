@@ -108,7 +108,9 @@ cd web && npm ci && npm run dev
 | `UNDERWRITER_PK` | agent | Underwriter key (can only post quotes) |
 | `SOURCE_A_PK`, `SOURCE_B_PK` | agent | Rain source signing keys |
 | `RELAYER_PK` | agent | Pays gas for reports, settlements (holds tQDAY only) |
-| `AWS_REGION`, `UNDERWRITER_MODEL` | agent | Bedrock region and model (`anthropic.claude-opus-5-5`) |
+| `GEMINI_API_KEY`, `GEMINI_MODEL` | agent | Gemini API key and model (`gemini-3.5-flash`); used for live quotes |
+| `ANTHROPIC_API_KEY`, `ANTHROPIC_MODEL` | agent | Claude via the Anthropic API (`claude-opus-5-5`); takes priority when set |
+| `AWS_REGION`, `UNDERWRITER_MODEL` | agent | Bedrock region and model (`anthropic.claude-opus-5-5`), used when no API key is set |
 | `LAB_POOL_ADDRESS`, `LAB_UNDERWRITER_PK`, `LAB_RELAYER_PK`, `LAB_OLD_REPORT` | web | Attack lab pool used by the attack buttons |
 
 ## Deployed addresses (Aevum testnet)

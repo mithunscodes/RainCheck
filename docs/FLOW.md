@@ -5,7 +5,7 @@
 1. Sunday, the `underwrite` job runs for each zone (AWS EventBridge schedule).
 2. It fetches next week's 51-member ECMWF ensemble (Open-Meteo) and the same calendar week from the last 10 years (Open-Meteo archive).
 3. `pricing.ts` turns that into the chance of a trigger day for each of the 7 days, the exact distribution of paid days (Poisson-binomial, capped at the weekly maximum), and a fair rate with a 25% margin.
-4. Claude Opus 5.5 gets those numbers, the band of rates the chain will accept this week, and any outside bulletin wrapped in `<bulletin>` tags as data. It answers with structured JSON: sell or skip, rate, and a plain-language rationale under 80 words.
+4. The model (live: Gemini 3.5 Flash; Claude Opus 5.5 when Bedrock or an Anthropic key is available) gets those numbers, the band of rates the chain will accept this week, and any outside bulletin wrapped in `<bulletin>` tags as data. It answers with structured JSON: sell or skip, rate, and a plain-language rationale under 80 words.
 5. The job asks the contract's free `checkQuote` view whether the quote would pass. If it passes, it posts `postQuote` with the rationale, which is stored in the `QuotePosted` event. If the model is down or refuses, the formula price is used.
 
 ## 2. Buying cover (the platform)
