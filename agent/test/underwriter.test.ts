@@ -128,3 +128,13 @@ describe("model routing helpers", () => {
     expect(r.decision.rationale.length).toBe(560);
   });
 });
+
+describe("model choice", () => {
+  it("prefers an Anthropic key, then Gemini, then Bedrock", async () => {
+    const { activeModel } = await import("../src/underwriter.js");
+    expect(activeModel({ ANTHROPIC_API_KEY: "k", GEMINI_API_KEY: "g" }).provider).toBe("anthropic");
+    expect(activeModel({ ANTHROPIC_API_KEY: "k" }).model).toBe("claude-opus-5-5");
+    expect(activeModel({ GEMINI_API_KEY: "g", GEMINI_MODEL: "gemini-x" })).toEqual({ provider: "gemini", model: "gemini-x" });
+    expect(activeModel({}).provider).toBe("bedrock");
+  });
+});

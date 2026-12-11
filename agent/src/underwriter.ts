@@ -3,6 +3,7 @@
 // next week's cover and at what price, and explains why in plain words.
 // It holds a key that can only call postQuote. The pool contract has the final say on every price.
 
+import Anthropic from "@anthropic-ai/sdk";
 import { AnthropicBedrockMantle } from "@anthropic-ai/bedrock-sdk";
 import { BedrockRuntimeClient, ConverseCommand } from "@aws-sdk/client-bedrock-runtime";
 import { z } from "zod";
@@ -163,8 +164,78 @@ export function bedrockModelLlm(region = process.env.AWS_REGION ?? "us-east-1"):
   return isAnthropicModel(MODEL) ? bedrockLlm(region) : converseLlm(region, MODEL);
 }
 
+const DECISION_JSON_SCHEMA = {
+  type: "object",
+  properties: {
+    sell: { type: "boolean" },
+    rateBps: { type: "integer" },
+    rationale: { type: "string" },
+  },
+  required: ["sell", "rateBps", "rationale"],
+  additionalProperties: false,
+} as const;
+
+/** Claude on the Anthropic API (key in ANTHROPIC_API_KEY), structured JSON output. Returns null on refusal. */
+export function anthropicApiLlm(model = process.env.ANTHROPIC_MODEL ?? "claude-opus-5-5"): Llm {
+  const client = new Anthropic();
+  return async (system, user) => {
+    const res = await client.messages.create({
+      model,
+      max_tokens: 4000,
+      system,
+      output_config: { effort: "medium", format: { type: "json_schema", schema: DECISION_JSON_SCHEMA } },
+      messages: [{ role: "user", content: user }],
+    });
+    if (res.stop_reason === "refusal") return null;
+    for (const b of res.content) if (b.type === "text") return b.text;
+    return null;
+  };
+}
+
+/** Google Gemini over its REST API (key in GEMINI_API_KEY), JSON response mode. */
+export function geminiLlm(model = process.env.GEMINI_MODEL ?? "gemini-2.5-flash"): Llm {
+  return async (system, user) => {
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
+    const res = await fetch(url, {
+      method: "POST",
+      headers: { "content-type": "application/json", "x-goog-api-key": process.env.GEMINI_API_KEY ?? "" },
+      body: JSON.stringify({
+        systemInstruction: { parts: [{ text: system }] },
+        contents: [{ role: "user", parts: [{ text: user }] }],
+        generationConfig: {
+          temperature: 0.2,
+          responseMimeType: "application/json",
+          responseSchema: {
+            type: "OBJECT",
+            properties: { sell: { type: "BOOLEAN" }, rateBps: { type: "INTEGER" }, rationale: { type: "STRING" } },
+            required: ["sell", "rateBps", "rationale"],
+          },
+        },
+      }),
+    });
+    if (!res.ok) throw new Error(`gemini ${res.status}: ${(await res.text()).slice(0, 200)}`);
+    const j = (await res.json()) as { candidates?: { content?: { parts?: { text?: string }[] } }[] };
+    const text = (j.candidates?.[0]?.content?.parts ?? []).map((p) => p.text ?? "").join("");
+    return extractJson(text);
+  };
+}
+
+/** Which model the underwriter will use, from the environment: Anthropic API key, then Gemini key, then Bedrock. */
+export function activeModel(env = process.env): { provider: "anthropic" | "gemini" | "bedrock"; model: string } {
+  if (env.ANTHROPIC_API_KEY) return { provider: "anthropic", model: env.ANTHROPIC_MODEL ?? "claude-opus-5-5" };
+  if (env.GEMINI_API_KEY) return { provider: "gemini", model: env.GEMINI_MODEL ?? "gemini-2.5-flash" };
+  return { provider: "bedrock", model: MODEL };
+}
+
+export function pickLlm(): Llm {
+  const a = activeModel();
+  if (a.provider === "anthropic") return anthropicApiLlm(a.model);
+  if (a.provider === "gemini") return geminiLlm(a.model);
+  return bedrockModelLlm();
+}
+
 /** Short model name for the on-chain rationale, e.g. "amazon.nova-pro-v1:0" -> "nova-pro-v1". */
-export function modelLabel(id = MODEL): string {
+export function modelLabel(id = activeModel().model): string {
   const last = id.split(".").slice(-1)[0] ?? id;
   return last.replace(/:\d+$/, "");
 }

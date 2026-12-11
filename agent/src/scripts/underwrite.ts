@@ -3,7 +3,7 @@
 
 import { chainNow, clients, explorerTx, poolAbi, selectorToError, ERROR_TEXT } from "../chain.js";
 import { climateWeek, ensembleWeek } from "../weather.js";
-import { bedrockModelLlm, MODEL, modelLabel, underwrite } from "../underwriter.js";
+import { activeModel, modelLabel, pickLlm, underwrite } from "../underwriter.js";
 import { ZONES } from "../zones.js";
 import { key, log, poolAddress } from "./env.js";
 import type { Hex } from "viem";
@@ -17,7 +17,7 @@ const MAX_EVENTS = Number(process.env.MAX_EVENTS ?? "3");
 
 const pool = poolAddress();
 const { pub, wallet, account } = clients(key("UNDERWRITER_PK"));
-const llm = process.env.NO_LLM ? undefined : bedrockModelLlm();
+const llm = process.env.NO_LLM ? undefined : pickLlm();
 
 const policy = await pub.readContract({ address: pool, abi: poolAbi, functionName: "getPolicy" });
 const today = await pub.readContract({ address: pool, abi: poolAbi, functionName: "currentDay" });
@@ -63,7 +63,7 @@ for (let z = 0; z < zoneCount; z++) {
   if (res.source === "model") res.decision.rationale = `[${modelLabel()}] ${res.decision.rationale}`.slice(0, 600);
   log("underwrite.decision", {
     zone: name,
-    model: res.source === "model" ? MODEL : "formula",
+    model: res.source === "model" ? `${activeModel().provider}:${activeModel().model}` : "formula",
     week,
     source: res.source,
     sell: res.decision.sell,
