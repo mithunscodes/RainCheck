@@ -2,6 +2,10 @@
 
 **When it pours, delivery riders get paid. No claim forms.**
 
+[![test](https://github.com/mithunscodes/RainCheck/actions/workflows/test.yml/badge.svg)](https://github.com/mithunscodes/RainCheck/actions/workflows/test.yml)
+
+**Live app (no wallet needed): https://raincheck-gray.vercel.app** · [Proof of every transaction](PROOF.md)
+
 Ravi delivers food in Chennai. On a heavy-rain day orders stall, roads flood, and he loses most of a day's pay. Platforms already promise riders insurance, but riders [fight over claims](https://inc42.com/features/insurance-promises-vs-ground-reality-gig-workers-push-back-on-zomato-swiggy-claims) and payouts come weeks late, if at all.
 
 RainCheck is **parametric rain cover** run on QDay's Aevum chain:
@@ -109,8 +113,11 @@ cd web && npm ci && npm run dev
 
 ## Deployed addresses (Aevum testnet)
 
+The pools are verified on the explorer, so their source can be read next to every transaction.
+
 | Contract | Address |
 | --- | --- |
+| Live app | https://raincheck-gray.vercel.app |
 | Live pool | [`0x7b4C4A559645E3872D59875674bb9b2528895689`](https://explorer-test.qday.info/address/0x7b4C4A559645E3872D59875674bb9b2528895689) |
 | Attack lab pool | [`0xe682f14ea7277abfc9074e94e92b5f097d35c57f`](https://explorer-test.qday.info/address/0xe682f14ea7277abfc9074e94e92b5f097d35c57f) |
 | Underwriter agent (ERC-8004) | #1877, owner `0x4e0B1F3934062B4d4e22b0B7b412cA006601644a` |
