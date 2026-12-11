@@ -103,3 +103,28 @@ describe("helpers", () => {
     expect(precheck(4001, c)).toBe("above-band");
   });
 });
+
+describe("model routing helpers", () => {
+  it("routes Anthropic ids to the Anthropic SDK and others to Converse", async () => {
+    const { isAnthropicModel } = await import("../src/underwriter.js");
+    expect(isAnthropicModel("anthropic.claude-opus-5-5")).toBe(true);
+    expect(isAnthropicModel("us.anthropic.claude-opus-5-5")).toBe(true);
+    expect(isAnthropicModel("apac.amazon.nova-pro-v1:0")).toBe(false);
+  });
+  it("extracts JSON from a wrapped answer", async () => {
+    const { extractJson } = await import("../src/underwriter.js");
+    expect(extractJson('```json\n{"sell":true,"rateBps":400,"rationale":"x"}\n```')).toBe('{"sell":true,"rateBps":400,"rationale":"x"}');
+    expect(extractJson("no json here")).toBeNull();
+  });
+  it("labels models briefly", async () => {
+    const { modelLabel } = await import("../src/underwriter.js");
+    expect(modelLabel("apac.amazon.nova-pro-v1:0")).toBe("nova-pro-v1");
+    expect(modelLabel("anthropic.claude-opus-5-5")).toBe("claude-opus-5-5");
+  });
+  it("cuts an over-long rationale instead of dropping the model's answer", async () => {
+    const { underwrite } = await import("../src/underwriter.js");
+    const r = await underwrite(ctx(), async () => JSON.stringify({ sell: true, rateBps: 900, rationale: "a".repeat(900) }));
+    expect(r.source).toBe("model");
+    expect(r.decision.rationale.length).toBe(560);
+  });
+});

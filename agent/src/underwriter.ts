@@ -1,8 +1,10 @@
-// The AI underwriter. Claude (Opus 5.5 on Amazon Bedrock) reads the risk numbers and any outside bulletin,
-// decides whether to sell next week's cover and at what price, and explains why in plain words.
+// The AI underwriter. A model on Amazon Bedrock (Claude Opus 5.5 by default, or any Bedrock model through the
+// Converse API, such as Amazon Nova) reads the risk numbers and any outside bulletin, decides whether to sell
+// next week's cover and at what price, and explains why in plain words.
 // It holds a key that can only call postQuote. The pool contract has the final say on every price.
 
 import { AnthropicBedrockMantle } from "@anthropic-ai/bedrock-sdk";
+import { BedrockRuntimeClient, ConverseCommand } from "@aws-sdk/client-bedrock-runtime";
 import { z } from "zod";
 import { allowedBand, premiumForRate, price, rateBps, type PricingInput, type PricingResult } from "./pricing.js";
 
@@ -120,6 +122,53 @@ export function bedrockLlm(region = process.env.AWS_REGION ?? "us-east-1"): Llm 
   };
 }
 
+/** True for Anthropic model ids, including cross-region profiles like "us.anthropic.claude-...". */
+export function isAnthropicModel(id: string): boolean {
+  return /(^|\.)anthropic\./.test(id);
+}
+
+/** Pull the first JSON object out of a model's text answer (models without structured output may wrap it). */
+export function extractJson(text: string): string | null {
+  const start = text.indexOf("{");
+  const end = text.lastIndexOf("}");
+  if (start < 0 || end <= start) return null;
+  return text.slice(start, end + 1);
+}
+
+/** Any Bedrock model through the Converse API (for example Amazon Nova). Asks for JSON and extracts it. */
+export function converseLlm(region = process.env.AWS_REGION ?? "us-east-1", modelId = MODEL): Llm {
+  const client = new BedrockRuntimeClient({ region });
+  return async (system, user) => {
+    const res = await client.send(
+      new ConverseCommand({
+        modelId,
+        system: [
+          {
+            text:
+              system +
+              "\n\nReply with ONLY a JSON object with keys sell (boolean), rateBps (integer), rationale (string). No other text.",
+          },
+        ],
+        messages: [{ role: "user", content: [{ text: user }] }],
+        inferenceConfig: { maxTokens: 800, temperature: 0.2 },
+      }),
+    );
+    const text = (res.output?.message?.content ?? []).map((c) => c.text ?? "").join("");
+    return extractJson(text);
+  };
+}
+
+/** The model named by UNDERWRITER_MODEL: Claude through the Anthropic Bedrock SDK, anything else through Converse. */
+export function bedrockModelLlm(region = process.env.AWS_REGION ?? "us-east-1"): Llm {
+  return isAnthropicModel(MODEL) ? bedrockLlm(region) : converseLlm(region, MODEL);
+}
+
+/** Short model name for the on-chain rationale, e.g. "amazon.nova-pro-v1:0" -> "nova-pro-v1". */
+export function modelLabel(id = MODEL): string {
+  const last = id.split(".").slice(-1)[0] ?? id;
+  return last.replace(/:\d+$/, "");
+}
+
 export async function underwrite(ctx: UnderwriteContext, llm?: Llm): Promise<UnderwriteResult> {
   const n = price(ctx.pricing);
   let decision: Decision = fallbackDecision(n);
@@ -129,7 +178,9 @@ export async function underwrite(ctx: UnderwriteContext, llm?: Llm): Promise<Und
     try {
       modelRaw = (await llm(SYSTEM, prompt(ctx, n))) ?? undefined;
       if (modelRaw) {
-        const parsed = DecisionSchema.safeParse(JSON.parse(modelRaw));
+        const raw = JSON.parse(modelRaw);
+        if (raw && typeof raw.rationale === "string") raw.rationale = raw.rationale.slice(0, 560);
+        const parsed = DecisionSchema.safeParse(raw);
         if (parsed.success) {
           decision = parsed.data;
           source = "model";
