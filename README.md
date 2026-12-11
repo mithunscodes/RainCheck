@@ -11,7 +11,7 @@ Ravi delivers food in Chennai. On a heavy-rain day orders stall, roads flood, an
 RainCheck is **parametric rain cover** run on QDay's Aevum chain:
 
 - A delivery platform funds a pool in tUSD8 and enrols its riders by city zone.
-- Every week an **AI underwriter** (Claude Opus 5.5 on Amazon Bedrock) prices next week's cover from a 51-member ECMWF ensemble forecast and 10 years of rain history.
+- Every week an **AI underwriter** (Claude Opus 5.5 on Amazon Bedrock) prices next week's cover from a 51-member ECMWF ensemble forecast and 10 years of rain history. If the model is unreachable, it falls back to a transparent formula, and the contract applies the same caps either way (see Known limits).
 - Two **independent rain sources** (Open-Meteo reanalysis and NASA POWER satellite data) sign each day's rain total per zone.
 - When **both** confirm rain at or above the trigger, a short challenge window opens, then anyone can call `settle()` and **every covered rider in that zone is paid in one transaction**.
 
@@ -128,6 +128,7 @@ Every transaction from the replay and the attack runs is listed in [PROOF.md](PR
 
 ## Known limits
 
+- **Live quotes currently come from the formula fallback.** Our AWS account is on a free plan that can't enable Anthropic models on Bedrock, so the underwriter posts formula prices and says so in each on-chain rationale. The Claude path is built and tested (`agent/src/underwriter.ts`, structured output, injection-safe prompt) and switches on with Bedrock access, with no contract change. The caps are the point: they bind whatever does the pricing.
 - **Basis risk.** Each zone is one ~10 km grid cell. It can pour on one street and stay dry at the grid point. Two sources and a 35 mm trigger reduce false triggers, not missed ones.
 - **Both rain sources run on our infrastructure.** They use different providers and keys, but a production pool needs independent attesters (for example the platform, a weather company and a rider union each running one).
 - **Testnet scale.** The faucet gives 1 tUSD8 a day, so payouts are fractions of a cent. The maths is the same at any scale.
