@@ -120,6 +120,8 @@ describe("model routing helpers", () => {
     const { modelLabel } = await import("../src/underwriter.js");
     expect(modelLabel("apac.amazon.nova-pro-v1:0")).toBe("nova-pro-v1");
     expect(modelLabel("anthropic.claude-opus-5-5")).toBe("claude-opus-5-5");
+    expect(modelLabel("us.anthropic.claude-opus-5-5")).toBe("claude-opus-5-5");
+    expect(modelLabel("gemini-3.5-flash")).toBe("gemini-3.5-flash");
   });
   it("cuts an over-long rationale instead of dropping the model's answer", async () => {
     const { underwrite } = await import("../src/underwriter.js");

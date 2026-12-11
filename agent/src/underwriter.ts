@@ -193,7 +193,7 @@ export function anthropicApiLlm(model = process.env.ANTHROPIC_MODEL ?? "claude-o
 }
 
 /** Google Gemini over its REST API (key in GEMINI_API_KEY), JSON response mode. */
-export function geminiLlm(model = process.env.GEMINI_MODEL ?? "gemini-2.5-flash"): Llm {
+export function geminiLlm(model = process.env.GEMINI_MODEL ?? "gemini-3.5-flash"): Llm {
   return async (system, user) => {
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
     const res = await fetch(url, {
@@ -223,7 +223,7 @@ export function geminiLlm(model = process.env.GEMINI_MODEL ?? "gemini-2.5-flash"
 /** Which model the underwriter will use, from the environment: Anthropic API key, then Gemini key, then Bedrock. */
 export function activeModel(env = process.env): { provider: "anthropic" | "gemini" | "bedrock"; model: string } {
   if (env.ANTHROPIC_API_KEY) return { provider: "anthropic", model: env.ANTHROPIC_MODEL ?? "claude-opus-5-5" };
-  if (env.GEMINI_API_KEY) return { provider: "gemini", model: env.GEMINI_MODEL ?? "gemini-2.5-flash" };
+  if (env.GEMINI_API_KEY) return { provider: "gemini", model: env.GEMINI_MODEL ?? "gemini-3.5-flash" };
   return { provider: "bedrock", model: MODEL };
 }
 
@@ -236,8 +236,9 @@ export function pickLlm(): Llm {
 
 /** Short model name for the on-chain rationale, e.g. "amazon.nova-pro-v1:0" -> "nova-pro-v1". */
 export function modelLabel(id = activeModel().model): string {
-  const last = id.split(".").slice(-1)[0] ?? id;
-  return last.replace(/:\d+$/, "");
+  // drop a Bedrock region/provider prefix ("apac.amazon.", "anthropic."); keep dotted versions like "gemini-3.5-flash"
+  const m = id.match(/(?:^|\.)(?:anthropic|amazon|meta|mistral|cohere|deepseek|qwen)\.(.+)$/);
+  return (m ? m[1] : id).replace(/:\d+$/, "");
 }
 
 export async function underwrite(ctx: UnderwriteContext, llm?: Llm): Promise<UnderwriteResult> {
